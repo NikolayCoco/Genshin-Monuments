@@ -74,6 +74,7 @@ gs_has_OnlyFans_leader = {
 			has_country_modifier = gs_leader_geleixiu
 			has_country_modifier = gs_leader_hua
 			has_country_modifier = gs_leader_paduo
+			has_country_modifier = gs_leader_zibai
 		}
 	}
 }
@@ -214,6 +215,7 @@ gs_has_gs_leader_with_vision_hydro = {
 			has_country_modifier = gs_leader_babala
 			has_country_modifier = gs_leader_mona
 			has_country_modifier = gs_leader_xingqiu
+			has_country_modifier = gs_leader_gongzi
 			has_country_modifier = gs_leader_yelan
 			has_country_modifier = gs_leader_xinhai
 			has_country_modifier = gs_leader_lingren
@@ -221,6 +223,7 @@ gs_has_gs_leader_with_vision_hydro = {
 			has_country_modifier = gs_leader_nilu
 			has_country_modifier = gs_leader_xigewen
 			has_country_modifier = gs_leader_malani
+			has_country_modifier = gs_leader_taliya
 			has_country_modifier = gs_leader_ainuo
 		}
 	}
@@ -245,6 +248,7 @@ gs_has_gs_leader_with_vision_pyro = {
 			has_country_modifier = gs_leader_tuoma
 			has_country_modifier = gs_leader_dixiya
 			has_country_modifier = gs_leader_linni
+			has_country_modifier = gs_leader_aleiqinuo
 			has_country_modifier = gs_leader_xiawolei
 			has_country_modifier = gs_leader_dulin
 			has_country_modifier = gs_leader_nike
@@ -269,6 +273,7 @@ gs_has_gs_leader_with_vision_cryo = {
 			has_country_modifier = gs_leader_shenhe
 			has_country_modifier = gs_leader_linghua
 			has_country_modifier = gs_leader_laiyila
+			has_country_modifier = gs_leader_ailuoyi
 			has_country_modifier = gs_leader_feimini
 			has_country_modifier = gs_leader_laiou
 			has_country_modifier = gs_leader_xialuodi
@@ -340,6 +345,7 @@ gs_has_gs_leader_MONDSTADT = {
 			has_country_modifier = gs_leader_luosha
 			has_country_modifier = gs_leader_youla
 			has_country_modifier = gs_leader_mika
+			has_country_modifier = gs_leader_taliya
 			has_country_modifier = gs_leader_dulin
 			has_country_modifier = gs_leader_faerjia
 			has_country_modifier = gs_leader_bulunni
@@ -494,6 +500,7 @@ gs_has_gs_leader_OTHER = {
 			has_country_modifier = gs_leader_kong
 			has_country_modifier = gs_leader_ying
 			has_country_modifier = gs_leader_ailuoyi
+			has_country_modifier = gs_leader_skirk
 		}
 	}
 }

@@ -1459,7 +1459,7 @@ gs_advisor_nike = { #尼可
 	ai_will_do = { factor = 0 }
 }
 ######################至冬
-gs_advisor_dadaliya = { #达达利亚
+gs_advisor_gongzi = { #达达利亚
 	monarch_power = MIL
 	allow_only_male = yes
 	
