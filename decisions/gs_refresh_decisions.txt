@@ -17,7 +17,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
 								religion_group = christian
 							}
@@ -31,48 +33,14 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
 								religion_group = christian
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_wendi } }
-					}
-					AND = {
-						has_great_project = {
-							type = jingfu
-							tier = 2
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
-							AND = {
-								OR = {
-									has_owner_culture = yes
-									has_owner_accepted_culture = yes
-								}
-								province_has_center_of_trade_of_level = 3
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_leader_luoen } }
-					}
-					AND = {
-						has_great_project = {
-							type = jingfu
-							tier = 3
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
-							AND = {
-								OR = {
-									has_owner_culture = yes
-									has_owner_accepted_culture = yes
-								}
-								province_has_center_of_trade_of_level = 3
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_leader_youla } }
 					}
 					AND = {
 						has_great_project = {
@@ -103,7 +71,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
 								religion_group = christian
 								owner = {
@@ -123,12 +93,16 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
 								religion_group = christian
 							}
 						}
-						NOT = { trade_goods = wine }
+						NOT = {
+							trade_goods = wine
+						}
 					}
 					AND = {
 						has_great_project = {
@@ -137,7 +111,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
 								religion_group = christian
 							}
@@ -151,7 +127,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
 								religion_group = christian
 							}
@@ -165,7 +143,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
 								religion = hussite
 								has_owner_religion = yes
@@ -175,48 +155,15 @@ country_decisions = {
 					}
 					AND = {
 						has_great_project = {
-							type = xingluo
-							tier = 3
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
-							AND = {
-								OR = {
-									has_owner_culture = yes
-									has_owner_accepted_culture = yes
-								}
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_leader_kong } }
-					}
-					AND = {
-						has_great_project = {
-							type = xingluo
-							tier = 3
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
-							AND = {
-								OR = {
-									has_owner_culture = yes
-									has_owner_accepted_culture = yes
-								}
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_leader_kong } }
-					}
-					AND = {
-						has_great_project = {
 							type = shiyan
 							tier = 3
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
-								
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_mika } }
@@ -228,7 +175,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
 								religion_group = christian
 							}
@@ -242,9 +191,13 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
-								owner = { adm_tech = 8 }
+								owner = {
+									adm_tech = 8
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_mona } }
@@ -256,9 +209,13 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
-								owner = { adm_tech = 8 }
+								owner = {
+									adm_tech = 8
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_lisha } }
@@ -270,9 +227,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
-								
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_leize } }
@@ -284,9 +242,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
-								
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_anbo } }
@@ -298,7 +257,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
 								OR = {
 									has_owner_culture = yes
@@ -310,12 +271,54 @@ country_decisions = {
 					}
 					AND = {
 						has_great_project = {
+							type = jingfu
+							tier = 2
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
+							AND = {
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+								province_has_center_of_trade_of_level = 3
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_luoen } }
+					}
+					AND = {
+						has_great_project = {
+							type = jingfu
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
+							AND = {
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+								province_has_center_of_trade_of_level = 3
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_youla } }
+					}
+					AND = {
+						has_great_project = {
 							type = fengche
 							tier = 3
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
 								OR = {
 									has_owner_culture = yes
@@ -332,9 +335,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
-								always = yes
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_luosha } }
@@ -346,9 +350,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
-								
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_shatang } }
@@ -360,14 +365,14 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
-								
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_abeiduo } }
 					}
-					########________璃月________################________璃月________################________璃月________########
 					########________璃月________################________璃月________################________璃月________########
 					########________璃月________################________璃月________################________璃月________########
 					########________璃月________################________璃月________################________璃月________########
@@ -380,7 +385,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
 							AND = {
 								culture_group = east_asian
 								OR = {
@@ -402,7 +409,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
 							AND = {
 								culture_group = east_asian
 								OR = {
@@ -424,14 +433,18 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
 							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
 								is_capital = yes
-								owner = { is_emperor_of_china = yes }
+								owner = {
+									is_emperor_of_china = yes
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_keqing } }
@@ -443,13 +456,19 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
 							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { employed_advisor = { is_male = no } }
+								owner = {
+									employed_advisor = {
+										is_male = no
+									}
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_ganyu } }
@@ -461,7 +480,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
 							AND = {
 								OR = {
 									has_owner_culture = yes
@@ -478,7 +499,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
 							AND = {
 								OR = {
 									has_owner_culture = yes
@@ -495,7 +518,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
 							AND = {
 								OR = {
 									has_owner_culture = yes
@@ -512,7 +537,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
 							AND = {
 								OR = {
 									has_owner_culture = yes
@@ -529,7 +556,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
 							AND = {
 								religion = confucianism
 								has_owner_religion = yes
@@ -537,7 +566,9 @@ country_decisions = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { harmony = 45 }
+								owner = {
+									harmony = 45
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_yaoyao } }
@@ -549,7 +580,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
 							AND = {
 								religion = confucianism
 								has_owner_religion = yes
@@ -557,29 +590,12 @@ country_decisions = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { harmony = 45 }
+								owner = {
+									harmony = 45
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_yanfei } }
-					}
-					AND = {
-						has_great_project = {
-							type = qingce
-							tier = 3
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND = {
-								religion = confucianism
-								has_owner_religion = yes
-								OR = {
-									has_owner_culture = yes
-									has_owner_accepted_culture = yes
-								}
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_leader_chongyun } }
 					}
 					AND = {
 						has_great_project = {
@@ -588,10 +604,20 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  { 
-								owner = { is_emperor_of_china = yes }
-								imperial_mandate = 60 
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+								AND =  {
+									owner = {
+										is_emperor_of_china = yes
+									}
+									imperial_mandate = 60
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_xiao } }
@@ -603,15 +629,19 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  { 
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
 								religion = confucianism
 								has_owner_religion = yes
-								owner = { harmony = 40 }
+								owner = {
+									harmony = 40
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_wanye } }
@@ -623,18 +653,48 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  { 
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
 								religion = confucianism
 								has_owner_religion = yes
-								owner = { harmony = 40 }
+								owner = {
+									harmony = 40
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_beidou } }
+					}
+					AND = {
+						has_great_project = {
+							type = hulao
+							tier = 2
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
+								culture_group = east_asian
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+								owner = {
+									mil_tech = 7
+								}
+								owner = {
+									is_emperor_of_china = yes
+								}
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_shenhe } }
 					}
 					AND = {
 						has_great_project = {
@@ -643,15 +703,21 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  { 
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
 								culture_group = east_asian
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { mil_tech = 7 }
-								owner = { is_emperor_of_china = yes }
+								owner = {
+									mil_tech = 7
+								}
+								owner = {
+									is_emperor_of_china = yes
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_xianyun } }
@@ -663,14 +729,18 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  { 
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
 								culture_group = east_asian
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { is_emperor_of_china = yes }
+								owner = {
+									is_emperor_of_china = yes
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_xiangling } }
@@ -682,14 +752,18 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  { 
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
 								culture_group = east_asian
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { is_emperor_of_china = yes }
+								owner = {
+									is_emperor_of_china = yes
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_hutao } }
@@ -701,14 +775,18 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  { 
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
 								culture_group = east_asian
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { is_emperor_of_china = yes }
+								owner = {
+									is_emperor_of_china = yes
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_qiqi } }
@@ -720,14 +798,18 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  { 
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
 								culture_group = east_asian
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { is_emperor_of_china = yes }
+								owner = {
+									is_emperor_of_china = yes
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_baizhu } }
@@ -739,8 +821,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  { 
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
 								culture = sichuanese
 								OR = {
 									has_owner_culture = yes
@@ -748,26 +832,9 @@ country_decisions = {
 								}
 							}
 						}
-						NOT = { trade_goods = salt }
-					}
-					AND = {
-						has_great_project = {
-							type = shimen
-							tier = 3
+						NOT = {
+							trade_goods = salt
 						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  { 
-								culture = xibei
-								OR = {
-									has_owner_culture = yes
-									has_owner_accepted_culture = yes
-								}
-								owner = { is_emperor_of_china = yes }
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_shimen_modifier } }
 					}
 					AND = {
 						has_great_project = {
@@ -776,8 +843,14 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
 								owner = {
 									is_emperor_of_china = yes
 									adm_tech = 15
@@ -790,7 +863,9 @@ country_decisions = {
 								}
 							}
 						}
-						NOT = { trade_goods = copper }
+						NOT = {
+							trade_goods = copper
+						}
 					}
 					AND = {
 						has_great_project = {
@@ -799,8 +874,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  { 
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -812,11 +889,13 @@ country_decisions = {
 											type = yanceng
 											tier = 1
 										}
-									}	
+									}
 								}
 							}
 						}
-						NOT = { trade_goods = gems }
+						NOT = {
+							trade_goods = gems
+						}
 					}
 					AND = {
 						has_great_project = {
@@ -825,8 +904,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  { 
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -843,7 +924,9 @@ country_decisions = {
 								artillery_in_province = 3
 							}
 						}
-						NOT = { trade_goods = iron }
+						NOT = {
+							trade_goods = iron
+						}
 					}
 					AND = {
 						has_great_project = {
@@ -852,8 +935,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  { 
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -875,12 +960,14 @@ country_decisions = {
 					AND = {
 						has_great_project = {
 							type = qiao
-							tier = 3
+							tier = 1
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
 								culture = jianghuai
 								OR = {
 									has_owner_culture = yes
@@ -888,7 +975,27 @@ country_decisions = {
 								}
 							}
 						}
-						NOT = { province_has_center_of_trade_of_level = 3 }
+						NOT = { province_has_center_of_trade_of_level = 1 }
+					}
+					AND = {
+						has_great_project = {
+							type = qiao
+							tier = 2
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
+								culture = jianghuai
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+							}
+						}
+						NOT = { province_has_center_of_trade_of_level = 2 }
 					}
 					AND = {
 						has_great_project = {
@@ -897,8 +1004,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
 								culture = jianghuai
 								OR = {
 									has_owner_culture = yes
@@ -915,8 +1024,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
 								culture = jianghuai
 								OR = {
 									has_owner_culture = yes
@@ -924,7 +1035,29 @@ country_decisions = {
 								}
 							}
 						}
-						NOT = { trade_goods = tea }
+						NOT = { province_has_center_of_trade_of_level = 3 }
+					}
+					AND = {
+						has_great_project = {
+							type = qiao
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
+								culture = jianghuai
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+							}
+						}
+						NOT = {
+							trade_goods = tea
+						}
 					}
 					AND = {
 						has_great_project = {
@@ -933,14 +1066,18 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
 								culture = cantonese
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { is_emperor_of_china = yes }
+								owner = {
+									is_emperor_of_china = yes
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_jiaming } }
@@ -952,14 +1089,18 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  {
-								culture = cantonese
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
+								culture = sichuanese
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { is_emperor_of_china = yes }
+								owner = {
+									is_emperor_of_china = yes
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_baojue_fanghong } }
@@ -971,14 +1112,18 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  {
-								culture = cantonese
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
+								culture = shandong_culture
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { is_emperor_of_china = yes }
+								owner = {
+									is_emperor_of_china = yes
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_chiwang_hexiedu } }
@@ -990,8 +1135,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -999,6 +1146,29 @@ country_decisions = {
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_xingqiu } }
+					}
+					AND = {
+						has_great_project = {
+							type = shimen
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
+								culture = xibei
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+								owner = {
+									is_emperor_of_china = yes
+								}
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_shimen_modifier } }
 					}
 					########________稻妻________################________稻妻________################________稻妻________########
 					########________稻妻________################________稻妻________################________稻妻________########
@@ -1012,8 +1182,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -1029,8 +1201,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -1049,8 +1223,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
 								religion = shinto
 								has_owner_religion = yes
 							}
@@ -1064,9 +1240,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
-								
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_modifier_huasanli } }
@@ -1078,8 +1255,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -1087,250 +1266,6 @@ country_decisions = {
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_xiaogong } }
-					}
-					AND = {
-						has_great_project = {
-							type = tianling
-							tier = 3
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
-								OR = {
-									has_owner_culture = yes
-									has_owner_accepted_culture = yes
-								}
-								culture_group = japanese_g
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_leader_pingzang } }
-					}
-					AND = {
-						has_great_project = {
-							type = mulou
-							tier = 2
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
-								OR = {
-									has_owner_culture = yes
-									has_owner_accepted_culture = yes
-								}
-								culture_group = japanese_g
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_leader_zaoyou } }
-					}
-					AND = {
-						has_great_project = {
-							type = mulou
-							tier = 3
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
-								OR = {
-									has_owner_culture = yes
-									has_owner_accepted_culture = yes
-								}
-								culture_group = japanese_g
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_leader_linghua } }
-					}
-					AND = {
-						has_great_project = {
-							type = zhenshou
-							tier = 3
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
-								religion = shinto
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_leader_kirara } }
-					}
-					AND = {
-						has_great_project = {
-							type = ganjin
-							tier = 2
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
-								OR = {
-									has_owner_culture = yes
-									has_owner_accepted_culture = yes
-								}
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_leader_jiuqiren } }
-					}
-					AND = {
-						has_great_project = {
-							type = ganjin
-							tier = 3
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
-								OR = {
-									has_owner_culture = yes
-									has_owner_accepted_culture = yes
-								}
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_leader_yidou } }
-					}
-					AND = {
-						has_great_project = {
-							type = shegu
-							tier = 3
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
-								owner = { adm_tech = 8 }
-							}
-						}
-						NOT = { trade_goods = gold }
-					}
-					AND = {
-						has_great_project = {
-							type = yuying
-							tier = 3
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
-								owner = { dip_tech = 8 }
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_leader_zeweier } }
-					}
-					AND = {
-						has_great_project = {
-							type = shenli
-							tier = 2
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
-								religion = shinto
-								has_owner_religion = yes
-								owner = {
-									estate_loyalty = {
-										estate = estate_church
-										loyalty = 35
-									}
-								}
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_leader_tuoma } }
-					}
-					AND = {
-						has_great_project = {
-							type = shenli
-							tier = 3
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
-								religion = shinto
-								has_owner_religion = yes
-								owner = {
-									estate_loyalty = {
-										estate = estate_church
-										loyalty = 35
-									}
-								}
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_leader_lingren } }
-					}
-					AND = {
-						has_great_project = {
-							type = qinglai
-							tier = 3
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
-								culture_group = japanese_g
-								OR = {
-									has_owner_culture = yes
-									has_owner_accepted_culture = yes
-								}
-								owner = { has_reform = pirate_republic_reform }
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_leader_baimugui } }
-					}
-					AND = {
-						has_great_project = {
-							type = shanhu
-							tier = 3
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
-								OR = {
-									has_owner_culture = yes
-									has_owner_accepted_culture = yes
-								}
-								culture = kyushuan
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_leader_xinhai } }
-					}
-					AND = {
-						has_great_project = {
-							type = tengdou
-							tier = 3
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
-								religion = shinto
-								has_owner_religion = yes
-								owner = { is_at_war = yes }
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_leader_wulang } }
-					}
-					AND = {
-						has_great_project = {
-							type = jianming
-							tier = 3
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
-								religion = animism
-								culture = ainu
-								OR = {
-									has_owner_culture = yes
-									has_owner_accepted_culture = yes
-								}
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_aliu_modifier } }
 					}
 					AND = {
 						has_great_project = {
@@ -1351,6 +1286,286 @@ country_decisions = {
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_ruixi } }
 					}
+					AND = {
+						has_great_project = {
+							type = tianling
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+								culture_group = japanese_g
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_pingzang } }
+					}
+					AND = {
+						has_great_project = {
+							type = mulou
+							tier = 2
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+								culture_group = japanese_g
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_zaoyou } }
+					}
+					AND = {
+						has_great_project = {
+							type = mulou
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+								culture_group = japanese_g
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_linghua } }
+					}
+					AND = {
+						has_great_project = {
+							type = zhenshou
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
+								religion = shinto
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_kirara } }
+					}
+					AND = {
+						has_great_project = {
+							type = ganjin
+							tier = 2
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_jiuqiren } }
+					}
+					AND = {
+						has_great_project = {
+							type = ganjin
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_yidou } }
+					}
+					AND = {
+						has_great_project = {
+							type = shegu
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
+								owner = {
+									adm_tech = 8
+								}
+							}
+						}
+						NOT = { trade_goods = gold }
+					}
+					AND = {
+						has_great_project = {
+							type = yuying
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
+								owner = {
+									dip_tech = 8
+								}
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_zeweier } }
+					}
+					AND = {
+						has_great_project = {
+							type = shenli
+							tier = 2
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
+								religion = shinto
+								has_owner_religion = yes
+								owner = {
+									estate_loyalty = {
+										estate = estate_church
+										loyalty = 35
+									}
+								}
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_tuoma } }
+					}
+					AND = {
+						has_great_project = {
+							type = shenli
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
+								religion = shinto
+								has_owner_religion = yes
+								owner = {
+									estate_loyalty = {
+										estate = estate_church
+										loyalty = 35
+									}
+								}
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_lingren } }
+					}
+					AND = {
+						has_great_project = {
+							type = qinglai
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
+								culture_group = japanese_g
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+								owner = {
+									has_reform = pirate_republic_reform
+								}
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_baimugui } }
+					}
+					AND = {
+						has_great_project = {
+							type = shanhu
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+								culture = kyushuan
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_xinhai } }
+					}
+					AND = {
+						has_great_project = {
+							type = tengdou
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
+								religion = shinto
+								has_owner_religion = yes
+								owner = {
+									is_at_war = yes
+								}
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_wulang } }
+					}
+					AND = {
+						has_great_project = {
+							type = jianming
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
+								religion = animism
+								culture = ainu
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_aliu_modifier } }
+					}
 					########________须弥________################________须弥________################________须弥________########
 					########________须弥________################________须弥________################________须弥________########
 					########________须弥________################________须弥________################________须弥________########
@@ -1363,11 +1578,23 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_naxida
+							}
+							AND = {
+								OR = {
+									culture_group = eastern_aryan
+									culture_group = hindusthani
+									culture_group = western_aryan
+									culture_group = dravidian
+									culture_group = central_indic
+								}
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
+								}
+								owner = {
+									is_female = yes
 								}
 							}
 						}
@@ -1380,14 +1607,18 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_naxida
+							}
+							AND = {
 								OR = {
 									AND = {
 										religion_group = dharmic
 										OR = {
 											has_owner_religion = yes
-											owner = { has_reform = indian_sultanate_reform }
+											owner = {
+												has_reform = indian_sultanate_reform
+											}
 										}
 									}
 									AND = {
@@ -1406,14 +1637,18 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_naxida
+							}
+							AND = {
 								OR = {
 									AND = {
 										religion_group = dharmic
 										OR = {
 											has_owner_religion = yes
-											owner = { has_reform = indian_sultanate_reform }
+											owner = {
+												has_reform = indian_sultanate_reform
+											}
 										}
 									}
 									AND = {
@@ -1432,9 +1667,13 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-							AND =  {
-								owner = { technology_group = indian }
+							owner = {
+								has_ruler_flag = gs_ruler_naxida
+							}
+							AND = {
+								owner = {
+									technology_group = indian
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_laiyila } }
@@ -1446,9 +1685,13 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-							AND =  {
-								owner = { technology_group = indian }
+							owner = {
+								has_ruler_flag = gs_ruler_naxida
+							}
+							AND = {
+								owner = {
+									technology_group = indian
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_falushan } }
@@ -1460,8 +1703,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_naxida
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -1477,8 +1722,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_naxida
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -1494,8 +1741,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_naxida
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -1511,8 +1760,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_naxida
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -1528,8 +1779,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_naxida
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -1545,12 +1798,46 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_naxida
+							}
+							AND = {
 								province_has_center_of_trade_of_level = 3
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_aierhaisen } }
+					}
+					AND = {
+						has_great_project = {
+							type = Bayda
+							tier = 2
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_naxida
+							}
+							AND = {
+								province_has_center_of_trade_of_level = 1
+							}
+						}
+						NOT = { province_has_center_of_trade_of_level = 2 }
+					}
+					AND = {
+						has_great_project = {
+							type = Bayda
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_naxida
+							}
+							AND = {
+								province_has_center_of_trade_of_level = 1
+							}
+						}
+						NOT = { province_has_center_of_trade_of_level = 3 }
 					}
 					AND = {
 						has_great_project = {
@@ -1559,8 +1846,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_naxida
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -1574,12 +1863,8 @@ country_decisions = {
 							type = Vanarana
 							tier = 3
 						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-							AND =  {
-								owner = { has_country_modifier = gs_leader_lana }
-							}
+						owner = {
+							has_country_modifier = gs_leader_lana
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_lanluomo } }
 					}
@@ -1590,8 +1875,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_naxida
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -1607,8 +1894,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_naxida
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -1624,16 +1913,22 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_naxida
+							}
+							AND = {
 								culture_group = turko_semitic
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
 								religion_group = muslim
-								NOT = { religion = sunni }
-								NOT = { has_owner_religion = yes }
+								NOT = {
+									religion = sunni
+								}
+								NOT = {
+									has_owner_religion = yes
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_saisuosi } }
@@ -1645,8 +1940,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_naxida
+							}
+							AND = {
 								culture_group = iranian
 								OR = {
 									has_owner_culture = yes
@@ -1661,7 +1958,11 @@ country_decisions = {
 							type = Tanit
 							tier = 3
 						}
-						NOT = { owner = { has_country_modifier = gs_jiede_fuchou_end } }
+						NOT = {
+							owner = {
+								has_country_modifier = gs_jiede_fuchou_end
+							}
+						}
 					}
 					AND = {
 						has_great_project = {
@@ -1671,33 +1972,23 @@ country_decisions = {
 						OR = {
 							AND = {
 								gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-								owner = { NOT = { has_country_modifier = gs_silusha_end } }
+								owner = {
+									NOT = {
+										has_country_modifier = gs_silusha_end
+									}
+								}
 							}
-							AND =  {
+							AND = {
+								NOT = {
+									gs_monuments_unlimit_trigger = yes
+								}
 								owner = {
 									religion = zoroastrian
-									NOT = { has_country_modifier = gs_silusha_end }
+									NOT = {
+										has_country_modifier = gs_silusha_end
+									}
 								}
 								has_owner_religion = yes
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_silusha_end } }
-					}
-					AND = {
-						has_great_project = {
-							type = Vourukasha
-							tier = 3
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-							AND =  {
-								religion = zoroastrian
-								OR = {
-									has_owner_culture = yes
-									has_owner_accepted_culture = yes
-								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_silusha_end } }
@@ -1714,14 +2005,18 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
 								culture_group = french
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { is_female = yes }
+								owner = {
+									is_female = yes
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_keluolinde } }
@@ -1733,14 +2028,18 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
 								culture_group = french
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { is_female = yes }
+								owner = {
+									is_female = yes
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_nawei } }
@@ -1752,13 +2051,19 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { employed_advisor = { is_male = no } }
+								owner = {
+									employed_advisor = {
+										is_male = no
+									}
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_xialuodi } }
@@ -1770,8 +2075,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -1787,8 +2094,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -1804,9 +2113,11 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
-								owner = { culture_group = french }
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
+								culture_group = french
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -1822,13 +2133,17 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { adm_tech = 8 }
+								owner = {
+									adm_tech = 8
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_feimini } }
@@ -1840,13 +2155,17 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { adm_tech = 8 }
+								owner = {
+									adm_tech = 8
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_linnite } }
@@ -1858,13 +2177,17 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { adm_tech = 8 }
+								owner = {
+									adm_tech = 8
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_linni } }
@@ -1876,8 +2199,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
 								culture = occitain
 								OR = {
 									has_owner_culture = yes
@@ -1894,8 +2219,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
 								culture = breton
 								OR = {
 									has_owner_culture = yes
@@ -1912,13 +2239,17 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { mil_tech = 8 }
+								owner = {
+									mil_tech = 8
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_xigewen } }
@@ -1930,13 +2261,17 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { mil_tech = 8 }
+								owner = {
+									mil_tech = 8
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_laiou } }
@@ -1948,8 +2283,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
 								OR = {
 									culture = english
 									culture = anglois
@@ -1969,8 +2306,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
 								culture_group = french
 								OR = {
 									has_owner_culture = yes
@@ -1999,8 +2338,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -2016,9 +2357,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
-								
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_yagebu } }
@@ -2030,9 +2372,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
-								
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_leinei } }
@@ -2044,19 +2387,42 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
-								
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_chaoyue } }
 					}
 					AND = {
 						has_great_project = {
+							type = Annapausis
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
+								owner = {
+									NOT = {
+										has_country_modifier = gs_Annapausis_real
+									}
+								}
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_Annapausis_real } }
+					}
+					AND = {
+						has_great_project = {
 							type = Aurea
 							tier = 3
 						}
-						owner = { tag = ROM }
+						owner = {
+							tag = ROM
+						}
 						NOT = { owner = { has_country_modifier = gs_Remuria_modifier } }
 					}
 					########________纳塔________################________纳塔________################________纳塔________########
@@ -2071,8 +2437,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_maweika }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_maweika
+							}
+							AND = {
 								religion = nahuatl
 								has_owner_religion = yes
 							}
@@ -2086,8 +2454,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_maweika }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_maweika
+							}
+							AND = {
 								religion = mesoamerican_religion
 								has_owner_religion = yes
 							}
@@ -2101,8 +2471,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_maweika }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_maweika
+							}
+							AND = {
 								religion = mesoamerican_religion
 								has_owner_religion = yes
 							}
@@ -2116,13 +2488,17 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_maweika }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_maweika
+							}
+							AND = {
 								religion = mesoamerican_religion
 								has_owner_religion = yes
 							}
 						}
-						NOT = { trade_goods = gems }
+						NOT = {
+							trade_goods = gems
+						}
 					}
 					AND = {
 						has_great_project = {
@@ -2131,13 +2507,17 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_maweika }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_maweika
+							}
+							AND = {
 								religion = mesoamerican_religion
 								has_owner_religion = yes
 							}
 						}
-						NOT = { trade_goods = gold }
+						NOT = {
+							trade_goods = gold
+						}
 					}
 					AND = {
 						has_great_project = {
@@ -2146,8 +2526,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_maweika }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_maweika
+							}
+							AND = {
 								religion = inti
 								has_owner_religion = yes
 							}
@@ -2161,8 +2543,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_maweika }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_maweika
+							}
+							AND = {
 								OR = {
 									AND = {
 										OR = {
@@ -2179,7 +2563,9 @@ country_decisions = {
 										has_owner_religion = yes
 									}
 									AND = {
-										owner = { technology_group = polynesian_tech }
+										owner = {
+											technology_group = polynesian_tech
+										}
 									}
 								}
 							}
@@ -2193,8 +2579,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_maweika }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_maweika
+							}
+							AND = {
 								religion = shamanism
 								has_owner_religion = yes
 							}
@@ -2208,8 +2596,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_maweika }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_maweika
+							}
+							AND = {
 								religion = shamanism
 								has_owner_religion = yes
 							}
@@ -2223,8 +2613,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_maweika }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_maweika
+							}
+							AND = {
 								religion = shamanism
 								has_owner_religion = yes
 							}
@@ -2238,8 +2630,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_maweika }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_maweika
+							}
+							AND = {
 								religion = shamanism
 								has_owner_religion = yes
 							}
@@ -2253,8 +2647,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_maweika }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_maweika
+							}
+							AND = {
 								religion = totemism
 								has_owner_religion = yes
 							}
@@ -2268,8 +2664,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_maweika }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_maweika
+							}
+							AND = {
 								religion = totemism
 								has_owner_religion = yes
 							}
@@ -2288,9 +2686,15 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_columbina }
+							owner = {
+								has_ruler_flag = gs_ruler_columbina
+							}
 							AND = {
-								always = yes
+								culture_group = scandinavian
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_columbina } }
@@ -2302,9 +2706,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_columbina }
+							owner = {
+								has_ruler_flag = gs_ruler_columbina
+							}
 							AND = {
-								always = yes
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_yakeda } }
@@ -2316,9 +2721,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_columbina }
+							owner = {
+								has_ruler_flag = gs_ruler_columbina
+							}
 							AND = {
-								always = yes
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_naifuer } }
@@ -2330,7 +2736,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_columbina }
+							owner = {
+								has_ruler_flag = gs_ruler_columbina
+							}
 							AND = {
 								culture_group = scandinavian
 								OR = {
@@ -2348,7 +2756,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_columbina }
+							owner = {
+								has_ruler_flag = gs_ruler_columbina
+							}
 							AND = {
 								always = yes
 							}
@@ -2362,7 +2772,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_columbina }
+							owner = {
+								has_ruler_flag = gs_ruler_columbina
+							}
 							AND = {
 								always = yes
 							}
@@ -2376,7 +2788,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_columbina }
+							owner = {
+								has_ruler_flag = gs_ruler_columbina
+							}
 							AND = {
 								religion = norse_pagan_reformed
 							}
@@ -2385,12 +2799,30 @@ country_decisions = {
 					}
 					AND = {
 						has_great_project = {
+							type = shiyanshejiju
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_columbina
+							}
+							AND = {
+								always = yes
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_sangduonie } }
+					}
+					AND = {
+						has_great_project = {
 							type = zhongyechangying
 							tier = 3
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_columbina }
+							owner = {
+								has_ruler_flag = gs_ruler_columbina
+							}
 							AND = {
 								culture = sapmi
 								OR = {
@@ -2408,7 +2840,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_columbina }
+							owner = {
+								has_ruler_flag = gs_ruler_columbina
+							}
 							AND = {
 								custom_trigger_tooltip = {
 									tooltip = monvdehuayuan_nike_help
@@ -2425,7 +2859,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_columbina }
+							owner = {
+								has_ruler_flag = gs_ruler_columbina
+							}
 							AND = {
 								OR = {
 									culture_group = baltic
@@ -2446,7 +2882,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_columbina }
+							owner = {
+								has_ruler_flag = gs_ruler_columbina
+							}
 							AND = {
 								OR = {
 									culture = prussian
@@ -2460,11 +2898,11 @@ country_decisions = {
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_faerjia } }
 					}
-					########________其他________################________其他________################________其他________########
-					########________其他________################________其他________################________其他________########
-					########________其他________################________其他________################________其他________########
-					########________其他________################________其他________################________其他________########
-					########________其他________################________其他________################________其他________########
+					########________异界________################________异界________################________异界________########
+					########________异界________################________异界________################________异界________########
+					########________异界________################________异界________################________异界________########
+					########________异界________################________异界________################________异界________########
+					########________异界________################________异界________################________异界________########
 					AND = {
 						has_great_project = {
 							type = masike
@@ -2472,13 +2910,27 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							AND =  {
-								owner = { num_of_colonists = 1 } 
+							AND = {
+								owner = {
+									num_of_colonists = 1
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_skirk } }
 					}
-					######限时地图######
+					AND = {
+						has_great_project = {
+							type = jinpingguo
+							tier = 1
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							AND = {
+								current_age = age_of_discovery
+							}
+						}
+						NOT = { province_has_center_of_trade_of_level = 1 }
+					}
 					AND = {
 						has_great_project = {
 							type = jinpingguo
@@ -2486,10 +2938,33 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							AND =  {
+							AND = {
 								current_age = age_of_discovery
 							}
-							NOT = {
+						}
+						NOT = { province_has_center_of_trade_of_level = 2 }
+					}
+					AND = {
+						has_great_project = {
+							type = jinpingguo
+							tier = 2
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							AND = {
+								current_age = age_of_discovery
+							}
+						}
+						NOT = { trade_goods = gold }
+					}
+					AND = {
+						has_great_project = {
+							type = jinpingguo
+							tier = 2
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							AND = {
 								current_age = age_of_discovery
 							}
 						}
@@ -2502,14 +2977,11 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							AND =  {
-								current_age = age_of_discovery
-							}
-							NOT = {
+							AND = {
 								current_age = age_of_discovery
 							}
 						}
-						NOT = { owner = { has_country_modifier = gs_leader_keli } }
+						NOT = { province_has_center_of_trade_of_level = 3 }
 					}
 					AND = {
 						has_great_project = {
@@ -2518,14 +2990,11 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							AND =  {
-								current_age = age_of_discovery
-							}
-							NOT = {
+							AND = {
 								current_age = age_of_discovery
 							}
 						}
-						NOT = { province_has_center_of_trade_of_level = 3 }
+						NOT = { owner = { has_country_modifier = gs_leader_keli } }
 					}
 					AND = {
 						has_great_project = {
@@ -2534,10 +3003,7 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							AND =  {
-								current_age = age_of_absolutism
-							}
-							NOT = {
+							AND = {
 								current_age = age_of_absolutism
 							}
 						}
@@ -2546,13 +3012,7 @@ country_decisions = {
 				}
 			}
 		}
-		allow = {
-			splendor = 5
-			adm_power = 50
-		}
 		effect = {
-			add_splendor = -5
-			add_adm_power = -50
 			every_owned_province = {
 				########________蒙德________################________蒙德________################________蒙德________########
 				########________蒙德________################________蒙德________################________蒙德________########
@@ -2567,7 +3027,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
 								religion_group = christian
 							}
@@ -2590,7 +3052,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
 								religion_group = christian
 							}
@@ -2603,34 +3067,6 @@ country_decisions = {
 							duration = -1
 						}
 						custom_tooltip = desc_gs_leader_wendi
-					}
-				}
-				if = {
-					limit = {
-						has_great_project = {
-							type = xifengchurch
-							tier = 3
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
-							AND = {
-								religion_group = christian
-								owner = {
-									estate_loyalty = {
-										estate = estate_church
-										loyalty = 35
-									}
-								}
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_leader_babala } }
-					}
-					owner = {
-						add_country_modifier = {
-							name = gs_leader_babala
-							duration = -1
-						}
 					}
 				}
 				if = {
@@ -2667,17 +3103,52 @@ country_decisions = {
 				if = {
 					limit = {
 						has_great_project = {
+							type = xifengchurch
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
+							AND = {
+								religion_group = christian
+								owner = {
+									estate_loyalty = {
+										estate = estate_church
+										loyalty = 35
+									}
+								}
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_babala } }
+					}
+					owner = {
+						add_country_modifier = {
+							name = gs_leader_babala
+							duration = -1
+						}
+						custom_tooltip = desc_gs_leader_babala
+					}
+				}
+				if = {
+					limit = {
+						has_great_project = {
 							type = chenxi
 							tier = 2
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
 								religion_group = christian
 							}
 						}
-						NOT = { trade_goods = wine }
+						NOT = {
+							trade_goods = wine
+						}
 					}
 					change_trade_goods = wine
 					if = {
@@ -2701,7 +3172,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
 								religion_group = christian
 							}
@@ -2724,7 +3197,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
 								religion_group = christian
 							}
@@ -2747,7 +3222,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
 								religion = hussite
 								has_owner_religion = yes
@@ -2766,40 +3243,15 @@ country_decisions = {
 				if = {
 					limit = {
 						has_great_project = {
-							type = xingluo
-							tier = 3
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
-							AND = {
-								OR = {
-									has_owner_culture = yes
-									has_owner_accepted_culture = yes
-								}
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_leader_kong } }
-					}
-					owner = {
-						add_country_modifier = {
-							name = gs_leader_kong
-							duration = -1
-						}
-						custom_tooltip = desc_gs_leader_kong
-					}
-				}
-				if = {
-					limit = {
-						has_great_project = {
 							type = shiyan
 							tier = 3
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
-								
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_mika } }
@@ -2820,7 +3272,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
 								religion_group = christian
 							}
@@ -2843,9 +3297,13 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
-								owner = { adm_tech = 8 }
+								owner = {
+									adm_tech = 8
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_mona } }
@@ -2866,9 +3324,13 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
-								owner = { adm_tech = 8 }
+								owner = {
+									adm_tech = 8
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_lisha } }
@@ -2889,9 +3351,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
-								
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_leize } }
@@ -2912,9 +3375,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
-								
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_anbo } }
@@ -2935,7 +3399,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
 								OR = {
 									has_owner_culture = yes
@@ -2961,7 +3427,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
 								OR = {
 									has_owner_culture = yes
@@ -2970,14 +3438,14 @@ country_decisions = {
 								province_has_center_of_trade_of_level = 3
 							}
 						}
-						NOT = { owner = { has_country_modifier = gs_leader_youla } }
+						NOT = { owner = { has_country_modifier = gs_leader_luoen } }
 					}
 					owner = {
 						add_country_modifier = {
 							name = gs_leader_luoen
 							duration = -1
 						}
-						custom_tooltip = gs_leader_luoen
+						custom_tooltip = desc_gs_leader_luoen
 					}
 				}
 				if = {
@@ -2988,7 +3456,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
 								OR = {
 									has_owner_culture = yes
@@ -3015,7 +3485,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
 								OR = {
 									has_owner_culture = yes
@@ -3041,9 +3513,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
-								always = yes
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_luosha } }
@@ -3064,9 +3537,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
-								
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_shatang } }
@@ -3087,9 +3561,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_wendi }
+							owner = {
+								has_ruler_flag = gs_ruler_wendi
+							}
 							AND = {
-								
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_abeiduo } }
@@ -3107,7 +3582,6 @@ country_decisions = {
 				########________璃月________################________璃月________################________璃月________########
 				########________璃月________################________璃月________################________璃月________########
 				########________璃月________################________璃月________################________璃月________########
-				########________璃月________################________璃月________################________璃月________########
 				if = {
 					limit = {
 						has_great_project = {
@@ -3116,7 +3590,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
 							AND = {
 								culture_group = east_asian
 								OR = {
@@ -3147,7 +3623,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
 							AND = {
 								culture_group = east_asian
 								OR = {
@@ -3178,14 +3656,18 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
 							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
 								is_capital = yes
-								owner = { is_emperor_of_china = yes }
+								owner = {
+									is_emperor_of_china = yes
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_keqing } }
@@ -3206,13 +3688,19 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
 							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { employed_advisor = { is_male = no } }
+								owner = {
+									employed_advisor = {
+										is_male = no
+									}
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_ganyu } }
@@ -3233,7 +3721,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
 							AND = {
 								OR = {
 									has_owner_culture = yes
@@ -3259,7 +3749,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
 							AND = {
 								OR = {
 									has_owner_culture = yes
@@ -3285,7 +3777,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
 							AND = {
 								OR = {
 									has_owner_culture = yes
@@ -3305,7 +3799,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
 							AND = {
 								OR = {
 									has_owner_culture = yes
@@ -3331,7 +3827,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
 							AND = {
 								religion = confucianism
 								has_owner_religion = yes
@@ -3339,7 +3837,9 @@ country_decisions = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { harmony = 45 }
+								owner = {
+									harmony = 45
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_yaoyao } }
@@ -3360,7 +3860,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
 							AND = {
 								religion = confucianism
 								has_owner_religion = yes
@@ -3368,7 +3870,9 @@ country_decisions = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { harmony = 45 }
+								owner = {
+									harmony = 45
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_yanfei } }
@@ -3384,43 +3888,25 @@ country_decisions = {
 				if = {
 					limit = {
 						has_great_project = {
-							type = qingce
-							tier = 3
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND = {
-								religion = confucianism
-								has_owner_religion = yes
-								OR = {
-									has_owner_culture = yes
-									has_owner_accepted_culture = yes
-								}
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_leader_chongyun } }
-					}
-					owner = {
-						add_country_modifier = {
-							name = gs_leader_chongyun
-							duration = -1
-						}
-						custom_tooltip = desc_gs_leader_chongyun
-					}
-				}
-				if = {
-					limit = {
-						has_great_project = {
 							type = wangshu
 							tier = 3
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  { 
-								owner = { is_emperor_of_china = yes }
-								imperial_mandate = 60 
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+								AND =  {
+									owner = {
+										is_emperor_of_china = yes
+									}
+									imperial_mandate = 60
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_xiao } }
@@ -3441,15 +3927,19 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  { 
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
 								religion = confucianism
 								has_owner_religion = yes
-								owner = { harmony = 40 }
+								owner = {
+									harmony = 40
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_wanye } }
@@ -3470,15 +3960,19 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  { 
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
 								religion = confucianism
 								has_owner_religion = yes
-								owner = { harmony = 40 }
+								owner = {
+									harmony = 40
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_beidou } }
@@ -3499,15 +3993,21 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  { 
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
 								culture_group = east_asian
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { mil_tech = 7 }
-								owner = { is_emperor_of_china = yes }
+								owner = {
+									mil_tech = 7
+								}
+								owner = {
+									is_emperor_of_china = yes
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_shenhe } }
@@ -3528,15 +4028,21 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  { 
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
 								culture_group = east_asian
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { mil_tech = 7 }
-								owner = { is_emperor_of_china = yes }
+								owner = {
+									mil_tech = 7
+								}
+								owner = {
+									is_emperor_of_china = yes
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_xianyun } }
@@ -3557,14 +4063,18 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  { 
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
 								culture_group = east_asian
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { is_emperor_of_china = yes }
+								owner = {
+									is_emperor_of_china = yes
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_xiangling } }
@@ -3580,19 +4090,55 @@ country_decisions = {
 				if = {
 					limit = {
 						has_great_project = {
-							type = bubulu
-							tier = 2
+							type = wangsheng
+							tier = 3
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  { 
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
 								culture_group = east_asian
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { is_emperor_of_china = yes }
+								owner = {
+									is_emperor_of_china = yes
+								}
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_hutao } }
+					}
+					owner = {
+						add_country_modifier = {
+							name = gs_leader_hutao
+							duration = -1
+						}
+						custom_tooltip = desc_gs_leader_hutao
+					}
+				}
+				if = {
+					limit = {
+						has_great_project = {
+							type = bubulu
+							tier = 2
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
+								culture_group = east_asian
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+								owner = {
+									is_emperor_of_china = yes
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_qiqi } }
@@ -3613,14 +4159,18 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  { 
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
 								culture_group = east_asian
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { is_emperor_of_china = yes }
+								owner = {
+									is_emperor_of_china = yes
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_baizhu } }
@@ -3636,41 +4186,15 @@ country_decisions = {
 				if = {
 					limit = {
 						has_great_project = {
-							type = wangsheng
-							tier = 3
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  { 
-								culture_group = east_asian
-								OR = {
-									has_owner_culture = yes
-									has_owner_accepted_culture = yes
-								}
-								owner = { is_emperor_of_china = yes }
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_leader_hutao } }
-					}
-					owner = {
-						add_country_modifier = {
-							name = gs_leader_hutao
-							duration = -1
-						}
-						custom_tooltip = desc_gs_leader_hutao
-					}
-				}
-				if = {
-					limit = {
-						has_great_project = {
 							type = dizhong
 							tier = 3
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  { 
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
 								culture = sichuanese
 								OR = {
 									has_owner_culture = yes
@@ -3678,7 +4202,9 @@ country_decisions = {
 								}
 							}
 						}
-						NOT = { trade_goods = salt }
+						NOT = {
+							trade_goods = salt
+						}
 					}
 					change_trade_goods = salt
 					if = {
@@ -3697,35 +4223,19 @@ country_decisions = {
 				if = {
 					limit = {
 						has_great_project = {
-							type = shimen
-							tier = 3
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  { 
-								culture = xibei
-								OR = {
-									has_owner_culture = yes
-									has_owner_accepted_culture = yes
-								}
-								owner = { is_emperor_of_china = yes }
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_shimen_modifier } }
-					}
-					owner = { country_event = { id = gs_monuments_events.60 } }
-				}
-				if = {
-					limit = {
-						has_great_project = {
 							type = yanceng
 							tier = 3
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
 								owner = {
 									is_emperor_of_china = yes
 									adm_tech = 15
@@ -3738,7 +4248,9 @@ country_decisions = {
 								}
 							}
 						}
-						NOT = { trade_goods = copper }
+						NOT = {
+							trade_goods = copper
+						}
 					}
 					change_trade_goods = copper
 					if = {
@@ -3762,8 +4274,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  { 
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -3775,11 +4289,13 @@ country_decisions = {
 											type = yanceng
 											tier = 1
 										}
-									}	
+									}
 								}
 							}
 						}
-						NOT = { trade_goods = gems }
+						NOT = {
+							trade_goods = gems
+						}
 					}
 					change_trade_goods = gems
 					if = {
@@ -3803,8 +4319,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  { 
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -3821,7 +4339,9 @@ country_decisions = {
 								artillery_in_province = 3
 							}
 						}
-						NOT = { trade_goods = iron }
+						NOT = {
+							trade_goods = iron
+						}
 					}
 					change_trade_goods = iron
 					if = {
@@ -3845,8 +4365,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  { 
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -3877,12 +4399,64 @@ country_decisions = {
 					limit = {
 						has_great_project = {
 							type = qiao
+							tier = 1
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
+								culture = jianghuai
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+							}
+						}
+						NOT = { province_has_center_of_trade_of_level = 1 }
+					}
+					center_of_trade = 1
+					add_center_of_trade_level = 1
+					create_or_add_center_of_trade_level = 1
+				}
+				if = {
+					limit = {
+						has_great_project = {
+							type = qiao
+							tier = 2
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
+								culture = jianghuai
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+							}
+						}
+						NOT = { province_has_center_of_trade_of_level = 2 }
+					}
+					center_of_trade = 2
+					add_center_of_trade_level = 2
+					create_or_add_center_of_trade_level = 2
+				}
+				if = {
+					limit = {
+						has_great_project = {
+							type = qiao
 							tier = 3
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
 								culture = jianghuai
 								OR = {
 									has_owner_culture = yes
@@ -3908,8 +4482,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
 								culture = jianghuai
 								OR = {
 									has_owner_culture = yes
@@ -3931,8 +4507,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
 								culture = jianghuai
 								OR = {
 									has_owner_culture = yes
@@ -3940,7 +4518,9 @@ country_decisions = {
 								}
 							}
 						}
-						NOT = { trade_goods = tea }
+						NOT = {
+							trade_goods = tea
+						}
 					}
 					change_trade_goods = tea
 					if = {
@@ -3964,14 +4544,18 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
 								culture = cantonese
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { is_emperor_of_china = yes }
+								owner = {
+									is_emperor_of_china = yes
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_jiaming } }
@@ -3992,14 +4576,18 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  {
-								culture = cantonese
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
+								culture = sichuanese
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { is_emperor_of_china = yes }
+								owner = {
+									is_emperor_of_china = yes
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_baojue_fanghong } }
@@ -4020,14 +4608,18 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  {
-								culture = cantonese
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
+								culture = shandong_culture
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { is_emperor_of_china = yes }
+								owner = {
+									is_emperor_of_china = yes
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_chiwang_hexiedu } }
@@ -4048,8 +4640,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_zhongli }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -4066,6 +4660,32 @@ country_decisions = {
 						custom_tooltip = desc_gs_leader_xingqiu
 					}
 				}
+				if = {
+					limit = {
+						has_great_project = {
+							type = shimen
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_zhongli
+							}
+							AND = {
+								culture = xibei
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+								owner = {
+									is_emperor_of_china = yes
+								}
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_shimen_modifier } }
+					}
+					owner = { country_event = { id = gs_monuments_events.60 } }
+				}
 				########________稻妻________################________稻妻________################________稻妻________########
 				########________稻妻________################________稻妻________################________稻妻________########
 				########________稻妻________################________稻妻________################________稻妻________########
@@ -4079,8 +4699,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -4105,8 +4727,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -4134,8 +4758,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
 								religion = shinto
 								has_owner_religion = yes
 							}
@@ -4158,9 +4784,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
-								
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_modifier_huasanli } }
@@ -4175,8 +4802,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -4192,357 +4821,6 @@ country_decisions = {
 						}
 						custom_tooltip = desc_gs_leader_xiaogong
 					}
-				}
-				if = {
-					limit = {
-						has_great_project = {
-							type = tianling
-							tier = 3
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
-								OR = {
-									has_owner_culture = yes
-									has_owner_accepted_culture = yes
-								}
-								culture_group = japanese_g
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_leader_pingzang } }
-					}
-					owner = {
-						add_country_modifier = {
-							name = gs_leader_pingzang
-							duration = -1
-						}
-						custom_tooltip = desc_gs_leader_pingzang
-					}
-				}
-				if = {
-					limit = {
-						has_great_project = {
-							type = mulou
-							tier = 2
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
-								OR = {
-									has_owner_culture = yes
-									has_owner_accepted_culture = yes
-								}
-								culture_group = japanese_g
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_leader_zaoyou } }
-					}
-					owner = {
-						add_country_modifier = {
-							name = gs_leader_zaoyou
-							duration = -1
-						}
-						custom_tooltip = desc_gs_leader_zaoyou
-					}
-				}
-				if = {
-					limit = {
-						has_great_project = {
-							type = mulou
-							tier = 3
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
-								OR = {
-									has_owner_culture = yes
-									has_owner_accepted_culture = yes
-								}
-								culture_group = japanese_g
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_leader_linghua } }
-					}
-					owner = {
-						add_country_modifier = {
-							name = gs_leader_linghua
-							duration = -1
-						}
-						custom_tooltip = desc_gs_leader_linghua
-					}
-				}
-				if = {
-					limit = {
-						has_great_project = {
-							type = zhenshou
-							tier = 3
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
-								religion = shinto
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_leader_kirara } }
-					}
-					owner = {
-						add_country_modifier = {
-							name = gs_leader_kirara
-							duration = -1
-						}
-						custom_tooltip = desc_gs_leader_kirara
-					}
-				}
-				if = {
-					limit = {
-						has_great_project = {
-							type = ganjin
-							tier = 2
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
-								OR = {
-									has_owner_culture = yes
-									has_owner_accepted_culture = yes
-								}
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_leader_jiuqiren } }
-					}
-					owner = {
-						add_country_modifier = {
-							name = gs_leader_jiuqiren
-							duration = -1
-						}
-						custom_tooltip = desc_gs_leader_jiuqiren
-					}
-				}
-				if = {
-					limit = {
-						has_great_project = {
-							type = ganjin
-							tier = 3
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
-								OR = {
-									has_owner_culture = yes
-									has_owner_accepted_culture = yes
-								}
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_leader_yidou } }
-					}
-					owner = {
-						add_country_modifier = {
-							name = gs_leader_yidou
-							 duration = -1
-						}
-						custom_tooltip = desc_gs_leader_yidou
-					}
-				}
-				if = {
-					limit = {
-						has_great_project = {
-							type = shegu
-							tier = 3
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
-								owner = { adm_tech = 8 }
-							}
-						}
-						NOT = { trade_goods = gold }
-					}
-					change_trade_goods = gold
-				}
-				if = {
-					limit = {
-						has_great_project = {
-							type = yuying
-							tier = 3
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
-								owner = { dip_tech = 8 }
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_leader_zeweier } }
-					}
-					owner = { country_event = { id = gs_monuments_events.42 } }
-				}
-				if = {
-					limit = {
-						has_great_project = {
-							type = shenli
-							tier = 2
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
-								religion = shinto
-								has_owner_religion = yes
-								owner = {
-									estate_loyalty = {
-										estate = estate_church
-										loyalty = 35
-									}
-								}
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_leader_tuoma } }
-					}
-					owner = {
-						add_country_modifier = {
-							name = gs_leader_tuoma
-							duration = -1
-						}
-						custom_tooltip = desc_gs_leader_tuoma
-					}
-				}
-				if = {
-					limit = {
-						has_great_project = {
-							type = shenli
-							tier = 3
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
-								religion = shinto
-								has_owner_religion = yes
-								owner = {
-									estate_loyalty = {
-										estate = estate_church
-										loyalty = 35
-									}
-								}
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_leader_lingren } }
-					}
-					owner = {
-						add_country_modifier = {
-							name = gs_leader_lingren
-							duration = -1
-						}
-						custom_tooltip = desc_gs_leader_lingren
-					}
-				}
-				if = {
-					limit = {
-						has_great_project = {
-							type = qinglai
-							tier = 3
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
-								culture_group = japanese_g
-								OR = {
-									has_owner_culture = yes
-									has_owner_accepted_culture = yes
-								}
-								owner = { has_reform = pirate_republic_reform }
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_leader_baimugui } }
-					}
-					owner = {
-						add_country_modifier = {
-							name = gs_leader_baimugui
-							duration = -1
-						}
-					}
-				}
-				if = {
-					limit = {
-						has_great_project = {
-							type = shanhu
-							tier = 3
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
-								OR = {
-									has_owner_culture = yes
-									has_owner_accepted_culture = yes
-								}
-								culture = kyushuan
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_leader_xinhai } }
-					}
-					owner = {
-						add_country_modifier = {
-							name = gs_leader_xinhai
-							duration = -1
-						}
-						custom_tooltip = desc_gs_leader_xinhai
-					}
-				}
-				if = {
-					limit = {
-						has_great_project = {
-							type = tengdou
-							tier = 3
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
-								religion = shinto
-								has_owner_religion = yes
-								owner = { is_at_war = yes }
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_leader_wulang } }
-					}
-					owner = {
-						add_country_modifier = {
-							name = gs_leader_wulang
-							duration = -1
-						}
-						custom_tooltip = desc_gs_leader_wulang
-					}
-				}
-				if = {
-					limit = {
-						has_great_project = {
-							type = jianming
-							tier = 3
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_leishen }
-							AND =  {
-								religion = animism
-								culture = ainu
-								OR = {
-									has_owner_culture = yes
-									has_owner_accepted_culture = yes
-								}
-							}
-						}
-						NOT = { owner = { has_country_modifier = gs_aliu_modifier } }
-					}
-					owner = { country_event = { id = gs_monuments_events.44 } }
 				}
 				if = {
 					limit = {
@@ -4572,6 +4850,393 @@ country_decisions = {
 						custom_tooltip = desc_gs_leader_ruixi
 					}
 				}
+				if = {
+					limit = {
+						has_great_project = {
+							type = tianling
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+								culture_group = japanese_g
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_pingzang } }
+					}
+					owner = {
+						add_country_modifier = {
+							name = gs_leader_pingzang
+							duration = -1
+						}
+						custom_tooltip = desc_gs_leader_pingzang
+					}
+				}
+				if = {
+					limit = {
+						has_great_project = {
+							type = mulou
+							tier = 2
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+								culture_group = japanese_g
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_zaoyou } }
+					}
+					owner = {
+						add_country_modifier = {
+							name = gs_leader_zaoyou
+							duration = -1
+						}
+						custom_tooltip = desc_gs_leader_zaoyou
+					}
+				}
+				if = {
+					limit = {
+						has_great_project = {
+							type = mulou
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+								culture_group = japanese_g
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_linghua } }
+					}
+					owner = {
+						add_country_modifier = {
+							name = gs_leader_linghua
+							duration = -1
+						}
+						custom_tooltip = desc_gs_leader_linghua
+					}
+				}
+				if = {
+					limit = {
+						has_great_project = {
+							type = zhenshou
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
+								religion = shinto
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_kirara } }
+					}
+					owner = {
+						add_country_modifier = {
+							name = gs_leader_kirara
+							duration = -1
+						}
+						custom_tooltip = desc_gs_leader_kirara
+					}
+				}
+				if = {
+					limit = {
+						has_great_project = {
+							type = ganjin
+							tier = 2
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_jiuqiren } }
+					}
+					owner = {
+						add_country_modifier = {
+							name = gs_leader_jiuqiren
+							duration = -1
+						}
+						custom_tooltip = desc_gs_leader_jiuqiren
+					}
+				}
+				if = {
+					limit = {
+						has_great_project = {
+							type = ganjin
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_yidou } }
+					}
+					owner = {
+						add_country_modifier = {
+							name = gs_leader_yidou
+							duration = -1
+						}
+						custom_tooltip = desc_gs_leader_yidou
+					}
+				}
+				if = {
+					limit = {
+						has_great_project = {
+							type = shegu
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
+								owner = {
+									adm_tech = 8
+								}
+							}
+						}
+						NOT = { trade_goods = gold }
+					}
+					change_trade_goods = gold
+				}
+				if = {
+					limit = {
+						has_great_project = {
+							type = yuying
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
+								owner = {
+									dip_tech = 8
+								}
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_zeweier } }
+					}
+					owner = { country_event = { id = gs_monuments_events.42 } }
+				}
+				if = {
+					limit = {
+						has_great_project = {
+							type = shenli
+							tier = 2
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
+								religion = shinto
+								has_owner_religion = yes
+								owner = {
+									estate_loyalty = {
+										estate = estate_church
+										loyalty = 35
+									}
+								}
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_tuoma } }
+					}
+					owner = {
+						add_country_modifier = {
+							name = gs_leader_tuoma
+							duration = -1
+						}
+						custom_tooltip = desc_gs_leader_tuoma
+					}
+				}
+				if = {
+					limit = {
+						has_great_project = {
+							type = shenli
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
+								religion = shinto
+								has_owner_religion = yes
+								owner = {
+									estate_loyalty = {
+										estate = estate_church
+										loyalty = 35
+									}
+								}
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_lingren } }
+					}
+					owner = {
+						add_country_modifier = {
+							name = gs_leader_lingren
+							duration = -1
+						}
+						custom_tooltip = desc_gs_leader_lingren
+					}
+				}
+				if = {
+					limit = {
+						has_great_project = {
+							type = qinglai
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
+								culture_group = japanese_g
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+								owner = {
+									has_reform = pirate_republic_reform
+								}
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_baimugui } }
+					}
+					owner = {
+						add_country_modifier = {
+							name = gs_leader_baimugui
+							duration = -1
+						}
+					}
+				}
+				if = {
+					limit = {
+						has_great_project = {
+							type = shanhu
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+								culture = kyushuan
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_xinhai } }
+					}
+					owner = {
+						add_country_modifier = {
+							name = gs_leader_xinhai
+							duration = -1
+						}
+						custom_tooltip = desc_gs_leader_xinhai
+					}
+				}
+				if = {
+					limit = {
+						has_great_project = {
+							type = tengdou
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
+								religion = shinto
+								has_owner_religion = yes
+								owner = {
+									is_at_war = yes
+								}
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_wulang } }
+					}
+					owner = {
+						add_country_modifier = {
+							name = gs_leader_wulang
+							duration = -1
+						}
+						custom_tooltip = desc_gs_leader_wulang
+					}
+				}
+				if = {
+					limit = {
+						has_great_project = {
+							type = jianming
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_leishen
+							}
+							AND = {
+								religion = animism
+								culture = ainu
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_aliu_modifier } }
+					}
+					owner = { country_event = { id = gs_monuments_events.44 } }
+				}
 				########________须弥________################________须弥________################________须弥________########
 				########________须弥________################________须弥________################________须弥________########
 				########________须弥________################________须弥________################________须弥________########
@@ -4585,11 +5250,23 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_naxida
+							}
+							AND = {
+								OR = {
+									culture_group = eastern_aryan
+									culture_group = hindusthani
+									culture_group = western_aryan
+									culture_group = dravidian
+									culture_group = central_indic
+								}
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
+								}
+								owner = {
+									is_female = yes
 								}
 							}
 						}
@@ -4611,14 +5288,18 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_naxida
+							}
+							AND = {
 								OR = {
 									AND = {
 										religion_group = dharmic
 										OR = {
 											has_owner_religion = yes
-											owner = { has_reform = indian_sultanate_reform } 
+											owner = {
+												has_reform = indian_sultanate_reform
+											}
 										}
 									}
 									AND = {
@@ -4646,14 +5327,18 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_naxida
+							}
+							AND = {
 								OR = {
 									AND = {
 										religion_group = dharmic
 										OR = {
 											has_owner_religion = yes
-											owner = { has_reform = indian_sultanate_reform } 
+											owner = {
+												has_reform = indian_sultanate_reform
+											}
 										}
 									}
 									AND = {
@@ -4663,7 +5348,7 @@ country_decisions = {
 								}
 							}
 						}
-						NOT = { owner = { has_country_modifier = gs_leader_bengbeng } }
+						NOT = { owner = { has_country_modifier = gs_leader_sainuo } }
 					}
 					owner = {
 						add_country_modifier = {
@@ -4681,9 +5366,13 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-							AND =  {
-								owner = { technology_group = indian }
+							owner = {
+								has_ruler_flag = gs_ruler_naxida
+							}
+							AND = {
+								owner = {
+									technology_group = indian
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_laiyila } }
@@ -4704,9 +5393,13 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-							AND =  {
-								owner = { technology_group = indian }
+							owner = {
+								has_ruler_flag = gs_ruler_naxida
+							}
+							AND = {
+								owner = {
+									technology_group = indian
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_falushan } }
@@ -4727,8 +5420,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_naxida
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -4753,8 +5448,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_naxida
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -4779,8 +5476,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_naxida
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -4805,8 +5504,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_naxida
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -4831,8 +5532,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_naxida
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -4857,8 +5560,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_naxida
+							}
+							AND = {
 								province_has_center_of_trade_of_level = 3
 							}
 						}
@@ -4875,13 +5580,57 @@ country_decisions = {
 				if = {
 					limit = {
 						has_great_project = {
+							type = Bayda
+							tier = 2
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_naxida
+							}
+							AND = {
+								province_has_center_of_trade_of_level = 1
+							}
+						}
+						NOT = { province_has_center_of_trade_of_level = 2 }
+					}
+					center_of_trade = 2
+					add_center_of_trade_level = 2
+					create_or_add_center_of_trade_level = 2
+				}
+				if = {
+					limit = {
+						has_great_project = {
+							type = Bayda
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_naxida
+							}
+							AND = {
+								province_has_center_of_trade_of_level = 1
+							}
+						}
+						NOT = { province_has_center_of_trade_of_level = 3 }
+					}
+					center_of_trade = 3
+					add_center_of_trade_level = 3
+					create_or_add_center_of_trade_level = 3
+				}
+				if = {
+					limit = {
+						has_great_project = {
 							type = Vimala
 							tier = 3
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_naxida
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -4898,12 +5647,8 @@ country_decisions = {
 							type = Vanarana
 							tier = 3
 						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-							AND =  {
-								owner = { has_country_modifier = gs_leader_lana }
-							}
+						owner = {
+							has_country_modifier = gs_leader_lana
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_lanluomo } }
 					}
@@ -4917,8 +5662,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_naxida
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -4943,8 +5690,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_naxida
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -4969,16 +5718,22 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_naxida
+							}
+							AND = {
 								culture_group = turko_semitic
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
 								religion_group = muslim
-								NOT = { religion = sunni }
-								NOT = { has_owner_religion = yes }
+								NOT = {
+									religion = sunni
+								}
+								NOT = {
+									has_owner_religion = yes
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_saisuosi } }
@@ -4999,8 +5754,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_naxida
+							}
+							AND = {
 								culture_group = iranian
 								OR = {
 									has_owner_culture = yes
@@ -5018,12 +5775,14 @@ country_decisions = {
 							type = Tanit
 							tier = 3
 						}
-						NOT = { owner = { has_country_modifier = gs_jiede_fuchou_end } }
+						NOT = {
+							owner = {
+								has_country_modifier = gs_jiede_fuchou_end
+							}
+						}
 					}
 					save_global_event_target_as = jiede_fuchou_target
-					owner = {
-						country_event = { id = gs_monuments_events.10 }
-					}
+					owner = { country_event = { id = gs_monuments_events.10 } }
 				}
 				if = {
 					limit = {
@@ -5034,13 +5793,21 @@ country_decisions = {
 						OR = {
 							AND = {
 								gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_naxida }
-								owner = { NOT = { has_country_modifier = gs_silusha_end } }
+								owner = {
+									NOT = {
+										has_country_modifier = gs_silusha_end
+									}
+								}
 							}
-							AND =  {
+							AND = {
+								NOT = {
+									gs_monuments_unlimit_trigger = yes
+								}
 								owner = {
 									religion = zoroastrian
-									NOT = { has_country_modifier = gs_silusha_end }
+									NOT = {
+										has_country_modifier = gs_silusha_end
+									}
 								}
 								has_owner_religion = yes
 							}
@@ -5063,14 +5830,18 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
 								culture_group = french
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { is_female = yes }
+								owner = {
+									is_female = yes
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_keluolinde } }
@@ -5091,14 +5862,18 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
 								culture_group = french
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { is_female = yes }
+								owner = {
+									is_female = yes
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_nawei } }
@@ -5119,13 +5894,19 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { employed_advisor = { is_male = no } }
+								owner = {
+									employed_advisor = {
+										is_male = no
+									}
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_xialuodi } }
@@ -5146,8 +5927,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -5172,8 +5955,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -5198,9 +5983,11 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
-								owner = { culture_group = french }
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
+								culture_group = french
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -5225,13 +6012,17 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { adm_tech = 8 }
+								owner = {
+									adm_tech = 8
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_feimini } }
@@ -5252,13 +6043,17 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { adm_tech = 8 }
+								owner = {
+									adm_tech = 8
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_linnite } }
@@ -5279,13 +6074,17 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { adm_tech = 8 }
+								owner = {
+									adm_tech = 8
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_linni } }
@@ -5306,8 +6105,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
 								culture = occitain
 								OR = {
 									has_owner_culture = yes
@@ -5333,8 +6134,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
 								culture = breton
 								OR = {
 									has_owner_culture = yes
@@ -5360,13 +6163,17 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { mil_tech = 8 }
+								owner = {
+									mil_tech = 8
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_xigewen } }
@@ -5378,7 +6185,8 @@ country_decisions = {
 						}
 						custom_tooltip = desc_gs_leader_xigewen
 					}
-				}				if = {
+				}
+				if = {
 					limit = {
 						has_great_project = {
 							type = Meropide
@@ -5386,13 +6194,17 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
 								}
-								owner = { mil_tech = 8 }
+								owner = {
+									mil_tech = 8
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_laiou } }
@@ -5413,8 +6225,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
 								OR = {
 									culture = english
 									culture = anglois
@@ -5443,8 +6257,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
 								culture_group = french
 								OR = {
 									has_owner_culture = yes
@@ -5459,6 +6275,7 @@ country_decisions = {
 							name = gs_leader_paxifu
 							duration = -1
 						}
+						custom_tooltip = desc_gs_leader_paxifu
 					}
 				}
 				if = {
@@ -5484,8 +6301,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
 								OR = {
 									has_owner_culture = yes
 									has_owner_accepted_culture = yes
@@ -5510,9 +6329,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
-								
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_yagebu } }
@@ -5522,6 +6342,7 @@ country_decisions = {
 							name = gs_leader_yagebu
 							duration = -1
 						}
+						custom_tooltip = desc_gs_leader_yagebu
 					}
 				}
 				if = {
@@ -5532,9 +6353,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
-								
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_leinei } }
@@ -5555,9 +6377,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_funingna }
-							AND =  {
-								
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_chaoyue } }
@@ -5573,15 +6396,38 @@ country_decisions = {
 				if = {
 					limit = {
 						has_great_project = {
+							type = Annapausis
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_funingna
+							}
+							AND = {
+								owner = {
+									NOT = {
+										has_country_modifier = gs_Annapausis_real
+									}
+								}
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_Annapausis_real } }
+					}
+					owner = { country_event = { id = gs_monuments_events.25 } }
+				}
+				if = {
+					limit = {
+						has_great_project = {
 							type = Aurea
 							tier = 3
 						}
-						owner = { tag = ROM }
+						owner = {
+							tag = ROM
+						}
 						NOT = { owner = { has_country_modifier = gs_Remuria_modifier } }
 					}
-					owner = {
-						country_event = { id = gs_monuments_events.45 }
-					}
+					owner = { country_event = { id = gs_monuments_events.45 } }
 				}
 				########________纳塔________################________纳塔________################________纳塔________########
 				########________纳塔________################________纳塔________################________纳塔________########
@@ -5596,8 +6442,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_maweika }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_maweika
+							}
+							AND = {
 								religion = nahuatl
 								has_owner_religion = yes
 							}
@@ -5620,8 +6468,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_maweika }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_maweika
+							}
+							AND = {
 								religion = mesoamerican_religion
 								has_owner_religion = yes
 							}
@@ -5644,8 +6494,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_maweika }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_maweika
+							}
+							AND = {
 								religion = mesoamerican_religion
 								has_owner_religion = yes
 							}
@@ -5668,13 +6520,17 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_maweika }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_maweika
+							}
+							AND = {
 								religion = mesoamerican_religion
 								has_owner_religion = yes
 							}
 						}
-						NOT = { trade_goods = gems }
+						NOT = {
+							trade_goods = gems
+						}
 					}
 					change_trade_goods = gems
 					if = {
@@ -5698,13 +6554,17 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_maweika }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_maweika
+							}
+							AND = {
 								religion = mesoamerican_religion
 								has_owner_religion = yes
 							}
 						}
-						NOT = { trade_goods = gold }
+						NOT = {
+							trade_goods = gold
+						}
 					}
 					change_trade_goods = gold
 				}
@@ -5716,8 +6576,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_maweika }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_maweika
+							}
+							AND = {
 								religion = inti
 								has_owner_religion = yes
 							}
@@ -5740,8 +6602,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_maweika }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_maweika
+							}
+							AND = {
 								OR = {
 									AND = {
 										OR = {
@@ -5758,7 +6622,9 @@ country_decisions = {
 										has_owner_religion = yes
 									}
 									AND = {
-										owner = { technology_group = polynesian_tech }
+										owner = {
+											technology_group = polynesian_tech
+										}
 									}
 								}
 							}
@@ -5781,8 +6647,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_maweika }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_maweika
+							}
+							AND = {
 								religion = shamanism
 								has_owner_religion = yes
 							}
@@ -5805,8 +6673,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_maweika }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_maweika
+							}
+							AND = {
 								religion = shamanism
 								has_owner_religion = yes
 							}
@@ -5829,8 +6699,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_maweika }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_maweika
+							}
+							AND = {
 								religion = shamanism
 								has_owner_religion = yes
 							}
@@ -5842,7 +6714,7 @@ country_decisions = {
 							name = gs_leader_qiasika
 							duration = -1
 						}
-						custom_tooltip = gs_leader_qiasika
+						custom_tooltip = desc_gs_leader_qiasika
 					}
 				}
 				if = {
@@ -5853,8 +6725,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_maweika }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_maweika
+							}
+							AND = {
 								religion = shamanism
 								has_owner_religion = yes
 							}
@@ -5866,7 +6740,7 @@ country_decisions = {
 							name = gs_leader_yifa
 							duration = -1
 						}
-						custom_tooltip = gs_leader_yifa
+						custom_tooltip = desc_gs_leader_yifa
 					}
 				}
 				if = {
@@ -5877,20 +6751,22 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_maweika }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_maweika
+							}
+							AND = {
 								religion = totemism
 								has_owner_religion = yes
 							}
 						}
-						NOT = { owner = { has_country_modifier = gs_leader_qiasika } }
+						NOT = { owner = { has_country_modifier = gs_leader_yianshan } }
 					}
 					owner = {
 						add_country_modifier = {
 							name = gs_leader_yianshan
 							duration = -1
 						}
-						custom_tooltip = gs_leader_yianshan
+						custom_tooltip = desc_gs_leader_yianshan
 					}
 				}
 				if = {
@@ -5901,20 +6777,22 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_maweika }
-							AND =  {
+							owner = {
+								has_ruler_flag = gs_ruler_maweika
+							}
+							AND = {
 								religion = totemism
 								has_owner_religion = yes
 							}
 						}
-						NOT = { owner = { has_country_modifier = gs_leader_qiasika } }
+						NOT = { owner = { has_country_modifier = gs_leader_niuniu } }
 					}
 					owner = {
 						add_country_modifier = {
 							name = gs_leader_niuniu
 							duration = -1
 						}
-						custom_tooltip = gs_leader_niuniu
+						custom_tooltip = desc_gs_leader_niuniu
 					}
 				}
 				########________挪德卡莱________################________挪德卡莱________################________挪德卡莱________########
@@ -5930,9 +6808,15 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_columbina }
+							owner = {
+								has_ruler_flag = gs_ruler_columbina
+							}
 							AND = {
-								always = yes
+								culture_group = scandinavian
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_columbina } }
@@ -5953,9 +6837,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_columbina }
+							owner = {
+								has_ruler_flag = gs_ruler_columbina
+							}
 							AND = {
-								always = yes
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_yakeda } }
@@ -5976,9 +6861,10 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_columbina }
+							owner = {
+								has_ruler_flag = gs_ruler_columbina
+							}
 							AND = {
-								always = yes
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_naifuer } }
@@ -5999,7 +6885,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_columbina }
+							owner = {
+								has_ruler_flag = gs_ruler_columbina
+							}
 							AND = {
 								culture_group = scandinavian
 								OR = {
@@ -6026,7 +6914,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_columbina }
+							owner = {
+								has_ruler_flag = gs_ruler_columbina
+							}
 							AND = {
 								always = yes
 							}
@@ -6049,7 +6939,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_columbina }
+							owner = {
+								has_ruler_flag = gs_ruler_columbina
+							}
 							AND = {
 								always = yes
 							}
@@ -6072,7 +6964,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_columbina }
+							owner = {
+								has_ruler_flag = gs_ruler_columbina
+							}
 							AND = {
 								religion = norse_pagan_reformed
 							}
@@ -6090,12 +6984,38 @@ country_decisions = {
 				if = {
 					limit = {
 						has_great_project = {
+							type = shiyanshejiju
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							owner = {
+								has_ruler_flag = gs_ruler_columbina
+							}
+							AND = {
+								always = yes
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_sangduonie } }
+					}
+					owner = {
+						add_country_modifier = {
+							name = gs_leader_sangduonie
+							duration = -1
+						}
+					}
+				}
+				if = {
+					limit = {
+						has_great_project = {
 							type = zhongyechangying
 							tier = 3
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_columbina }
+							owner = {
+								has_ruler_flag = gs_ruler_columbina
+							}
 							AND = {
 								culture = sapmi
 								OR = {
@@ -6122,7 +7042,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_columbina }
+							owner = {
+								has_ruler_flag = gs_ruler_columbina
+							}
 							AND = {
 								custom_trigger_tooltip = {
 									tooltip = monvdehuayuan_nike_help
@@ -6148,7 +7070,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_columbina }
+							owner = {
+								has_ruler_flag = gs_ruler_columbina
+							}
 							AND = {
 								OR = {
 									culture_group = baltic
@@ -6178,7 +7102,9 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							owner = { has_ruler_flag = gs_ruler_columbina }
+							owner = {
+								has_ruler_flag = gs_ruler_columbina
+							}
 							AND = {
 								OR = {
 									culture = prussian
@@ -6200,11 +7126,11 @@ country_decisions = {
 						custom_tooltip = desc_gs_leader_faerjia
 					}
 				}
-				########________其他________################________其他________################________其他________########
-				########________其他________################________其他________################________其他________########
-				########________其他________################________其他________################________其他________########
-				########________其他________################________其他________################________其他________########
-				########________其他________################________其他________################________其他________########
+				########________异界________################________异界________################________异界________########
+				########________异界________################________异界________################________异界________########
+				########________异界________################________异界________################________异界________########
+				########________异界________################________异界________################________异界________########
+				########________异界________################________异界________################________异界________########
 				if = {
 					limit = {
 						has_great_project = {
@@ -6213,21 +7139,40 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							AND =  {
-								owner = { num_of_colonists = 1 } 
+							AND = {
+								owner = {
+									num_of_colonists = 1
+								}
 							}
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_skirk } }
 					}
 					owner = {
 						add_country_modifier = {
-							name = gs_leader_ying
+							name = gs_leader_skirk
 							duration = -1
 						}
-						custom_tooltip = desc_gs_leader_ying
+						custom_tooltip = desc_gs_leader_skirk
 					}
 				}
-				######限时地图######
+				if = {
+					limit = {
+						has_great_project = {
+							type = jinpingguo
+							tier = 1
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							AND = {
+								current_age = age_of_discovery
+							}
+						}
+						NOT = { province_has_center_of_trade_of_level = 1 }
+					}
+					center_of_trade = 1
+					add_center_of_trade_level = 1
+					create_or_add_center_of_trade_level = 1
+				}
 				if = {
 					limit = {
 						has_great_project = {
@@ -6236,10 +7181,41 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							AND =  {
+							AND = {
 								current_age = age_of_discovery
 							}
-							NOT = {
+						}
+						NOT = { province_has_center_of_trade_of_level = 2 }
+					}
+					center_of_trade = 2
+					add_center_of_trade_level = 2
+					create_or_add_center_of_trade_level = 2
+				}
+				if = {
+					limit = {
+						has_great_project = {
+							type = jinpingguo
+							tier = 2
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							AND = {
+								current_age = age_of_discovery
+							}
+						}
+						NOT = { trade_goods = gold }
+					}
+					change_trade_goods = gold
+				}
+				if = {
+					limit = {
+						has_great_project = {
+							type = jinpingguo
+							tier = 2
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							AND = {
 								current_age = age_of_discovery
 							}
 						}
@@ -6261,10 +7237,25 @@ country_decisions = {
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							AND =  {
+							AND = {
 								current_age = age_of_discovery
 							}
-							NOT = {
+						}
+						NOT = { province_has_center_of_trade_of_level = 3 }
+					}
+					center_of_trade = 3
+					add_center_of_trade_level = 3
+					create_or_add_center_of_trade_level = 3
+				}
+				if = {
+					limit = {
+						has_great_project = {
+							type = jinpingguo
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							AND = {
 								current_age = age_of_discovery
 							}
 						}
@@ -6281,36 +7272,12 @@ country_decisions = {
 				if = {
 					limit = {
 						has_great_project = {
-							type = jinpingguo
-							tier = 3
-						}
-						OR = {
-							gs_monuments_unlimit_trigger = yes
-							AND =  {
-								current_age = age_of_discovery
-							}
-							NOT = {
-								current_age = age_of_discovery
-							}
-						}
-						NOT = { province_has_center_of_trade_of_level = 3 }
-					}
-					center_of_trade = 3
-					add_center_of_trade_level = 3
-					create_or_add_center_of_trade_level = 3
-				}
-				if = {
-					limit = {
-						has_great_project = {
 							type = Simulanka
 							tier = 3
 						}
 						OR = {
 							gs_monuments_unlimit_trigger = yes
-							AND =  {
-								current_age = age_of_absolutism
-							}
-							NOT = {
+							AND = {
 								current_age = age_of_absolutism
 							}
 						}
@@ -6324,8 +7291,6 @@ country_decisions = {
 						custom_tooltip = desc_gs_leader_dulin
 					}
 				}
-
-
 			}
 			custom_tooltip = gs_refresh_reward_end_tt
 		}
