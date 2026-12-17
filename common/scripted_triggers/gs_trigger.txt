@@ -479,7 +479,6 @@ gs_has_gs_leader_NodKrai = {
 			has_country_modifier = gs_leader_yeluoya
 			has_country_modifier = gs_leader_linnea
 			has_country_modifier = gs_leader_nike
-			#has_country_modifier = gs_leader_sagnduonie
 		}
 	}
 }
