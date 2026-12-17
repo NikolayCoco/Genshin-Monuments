@@ -1282,6 +1282,7 @@ huisheng = {	#回声之子
 				artillery_fire = 0.5
 			}
 		}
+		on_upgraded = { }
 	}
 	tier_2 = {
 		upgrade_time = {

@@ -1809,12 +1809,12 @@ qingce = {	#轻策庄
 				harmonization_speed = 0.1
 				trade_efficiency = 0.1
 			}
+		}
 		on_upgraded = {
 			add_base_tax = 1
 			add_base_production = 1
 			add_base_manpower = 1
 			}
-		}
 	}
 	tier_2 = {
 		upgrade_time = {

@@ -3599,12 +3599,12 @@ jiutiao = {	#九条阵屋
 				land_morale = 0.05
 				infantry_power = 0.1
 			}
+		}
 		on_upgraded = { }
 	}
 	tier_2 = {
 		upgrade_time = {
 			months = 240
-			}
 		}
 		cost_to_upgrade = {
 			factor = 3200
@@ -3625,11 +3625,11 @@ jiutiao = {	#九条阵屋
 				infantry_power = 0.2
 				artillery_fire = 0.5
 			}
+		}
 		on_upgraded = {
 			add_base_tax = 1
 			add_base_production = 1
 			add_base_manpower = 1
-			}
 		}
 	}
 	tier_3 = {
