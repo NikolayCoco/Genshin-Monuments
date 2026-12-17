@@ -918,4 +918,125 @@ spriteTypes = {
 		name = "GFX_great_project_ZZZnew"
 		texturefile = "gfx//interface//great_projects//ZZZnew.dds"
 	}
+	########————————至冬————————########
+	spriteType = {#凝露镇
+		name = "GFX_great_project_ningluzhen"
+		texturefile = "gfx//interface//great_projects//ningluzhen.dds"
+	}
+	spriteType = {#巡猎者木屋
+		name = "GFX_great_project_xunliezhemuwu"
+		texturefile = "gfx//interface//great_projects//xunliezhemuwu.dds"
+	}
+	spriteType = {#曙光车站
+		name = "GFX_great_project_shuguangchezhan"
+		texturefile = "gfx//interface//great_projects//shuguangchezhan.dds"
+	}
+	spriteType = {#古兽冰原
+		name = "GFX_great_project_gushoubingyuan"
+		texturefile = "gfx//interface//great_projects//gushoubingyuan.dds"
+	}
+	spriteType = {#海屑镇
+		name = "GFX_great_project_haixiezhen"
+		texturefile = "gfx//interface//great_projects//haixiezhen.dds"
+	}
+	spriteType = {#奥古洛夫镇
+		name = "GFX_great_project_aoguluofuzhen"
+		texturefile = "gfx//interface//great_projects//aoguluofuzhen.dds"
+	}
+	spriteType = {#生栖树沼
+		name = "GFX_great_project_shengqishuzhao"
+		texturefile = "gfx//interface//great_projects//shengqishuzhao.dds"
+	}
+	spriteType = {#列车总站
+		name = "GFX_great_project_liechezongzhan"
+		texturefile = "gfx//interface//great_projects//liechezongzhan.dds"
+	}
+	spriteType = {#至冬宫
+		name = "GFX_great_project_zhidonggong"
+		texturefile = "gfx//interface//great_projects//zhidonggong.dds"
+	}
+	spriteType = {#格鲁波夫
+		name = "GFX_great_project_gelubofu"
+		texturefile = "gfx//interface//great_projects//gelubofu.dds"
+	}
+	spriteType = {#「冬契军」总部
+		name = "GFX_great_project_dongqijunzongbu"
+		texturefile = "gfx//interface//great_projects//dongqijunzongbu.dds"
+	}
+	spriteType = {#科洛列夫茨基剧院
+		name = "GFX_great_project_keluoliefucijijuyuan"
+		texturefile = "gfx//interface//great_projects//keluoliefucijijuyuan.dds"
+	}
+	spriteType = {#克什尼克之炬
+		name = "GFX_great_project_keshinikezhiju"
+		texturefile = "gfx//interface//great_projects//keshinikezhiju.dds"
+	}
+	spriteType = {#悲悼的圣所
+		name = "GFX_great_project_beidaodeshengsuo"
+		texturefile = "gfx//interface//great_projects//beidaodeshengsuo.dds"
+	}
+	spriteType = {#白冕宫
+		name = "GFX_great_project_baimiangong"
+		texturefile = "gfx//interface//great_projects//baimiangong.dds"
+	}
+	spriteType = {#沙皇白桦
+		name = "GFX_great_project_shahuangbaihua"
+		texturefile = "gfx//interface//great_projects//shahuangbaihua.dds"
+	}
+	spriteType = {#霜精的村落
+		name = "GFX_great_project_shuangjingdecunluo"
+		texturefile = "gfx//interface//great_projects//shuangjingdecunluo.dds"
+	}
+	spriteType = {#彩冰镇
+		name = "GFX_great_project_caibingzhen"
+		texturefile = "gfx//interface//great_projects//caibingzhen.dds"
+	}
+	spriteType = {#赫斯珀里德斯之馆
+		name = "GFX_great_project_hesipolidesizhiguan"
+		texturefile = "gfx//interface//great_projects//hesipolidesizhiguan.dds"
+	}
+	spriteType = {#汐歌洞窟
+		name = "GFX_great_project_xigedongku"
+		texturefile = "gfx//interface//great_projects//xigedongku.dds"
+	}
+	spriteType = {#雪桦车站
+		name = "GFX_great_project_xuehuachezhan"
+		texturefile = "gfx//interface//great_projects//xuehuachezhan.dds"
+	}
+	spriteType = {#大枢纽
+		name = "GFX_great_project_dashuniu"
+		texturefile = "gfx//interface//great_projects//dashuniu.dds"
+	}
+	spriteType = {#新基捷城
+		name = "GFX_great_project_xinjijiecheng"
+		texturefile = "gfx//interface//great_projects//xinjijiecheng.dds"
+	}
+	spriteType = {#晶树溶洞
+		name = "GFX_great_project_jingshurongdong"
+		texturefile = "gfx//interface//great_projects//jingshurongdong.dds"
+	}
+	spriteType = {#特普洛绿洲
+		name = "GFX_great_project_tepuluolvzhou"
+		texturefile = "gfx//interface//great_projects//tepuluolvzhou.dds"
+	}
+	spriteType = {#星贯长峡
+		name = "GFX_great_project_xingguanchangxia"
+		texturefile = "gfx//interface//great_projects//xingguanchangxia.dds"
+	}
+	spriteType = {#旧基捷城
+		name = "GFX_great_project_jiujijiecheng"
+		texturefile = "gfx//interface//great_projects//jiujijiecheng.dds"
+	}
+	spriteType = {#冰映之镜宫
+		name = "GFX_great_project_bingyingzhijinggong"
+		texturefile = "gfx//interface//great_projects//bingyingzhijinggong.dds"
+	}
+	spriteType = {#如翼之峰
+		name = "GFX_great_project_ruyizhifeng"
+		texturefile = "gfx//interface//great_projects//ruyizhifeng.dds"
+	}
+	spriteType = {#贝洛沃迪港
+		name = "GFX_great_project_beiluowodigang"
+		texturefile = "gfx//interface//great_projects//beiluowodigang.dds"
+	}
 }
