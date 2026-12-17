@@ -127,6 +127,7 @@ gs_has_gs_leader_with_vision_anemo = {
 			has_country_modifier = gs_leader_yakeda
 			has_country_modifier = gs_leader_faerjia
 			has_country_modifier = gs_leader_bulunni
+			has_country_modifier = gs_leader_weisina
 		}
 	}
 }
@@ -177,6 +178,10 @@ gs_has_gs_leader_with_vision_electro = {
 			has_country_modifier = gs_leader_niuniu
 			has_country_modifier = gs_leader_yiniefu
 			has_country_modifier = gs_leader_feilinsi
+			has_country_modifier = gs_leader_aluoxia
+			has_country_modifier = gs_leader_walieli
+			has_country_modifier = gs_leader_mitiya
+			has_country_modifier = gs_leader_danika
 		}
 	}
 }
@@ -225,6 +230,7 @@ gs_has_gs_leader_with_vision_hydro = {
 			has_country_modifier = gs_leader_malani
 			has_country_modifier = gs_leader_taliya
 			has_country_modifier = gs_leader_ainuo
+			has_country_modifier = gs_leader_woyanisha
 		}
 	}
 }
@@ -282,6 +288,7 @@ gs_has_gs_leader_with_vision_cryo = {
 			#has_country_modifier = gs_leader_skirk
 			has_country_modifier = gs_leader_luoen
 			has_country_modifier = gs_leader_sangduonie
+			has_country_modifier = gs_leader_aodaita
 		}
 	}
 }
@@ -318,6 +325,7 @@ gs_has_gs_leader_with_element = {
 	
 			has_country_modifier = gs_leader_kong
 			has_country_modifier = gs_leader_ying
+			has_country_modifier = gs_leader_anastasya
 		}
 	}
 }
@@ -489,6 +497,15 @@ gs_has_gs_leader_SNEZHNAYA = {
 			#gs_has_gs_leader_NodKrai = yes
 			has_country_modifier = gs_leader_gongzi
 			has_country_modifier = gs_leader_aleiqinuo
+			has_country_modifier = gs_leader_sangduonie
+			has_country_modifier = gs_leader_aluoxia
+			has_country_modifier = gs_leader_aodaita
+			has_country_modifier = gs_leader_woyanisha
+			has_country_modifier = gs_leader_weisina
+			has_country_modifier = gs_leader_walieli
+			has_country_modifier = gs_leader_mitiya
+			has_country_modifier = gs_leader_anastasya
+			has_country_modifier = gs_leader_danika
 		}
 	}
 }

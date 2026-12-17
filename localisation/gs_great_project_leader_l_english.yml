@@ -436,3 +436,30 @@
  gs_leader_hua_personality:0 "£fusheng£ µljmû›m‘Nû¨X\n\n\n\n\n\n\n\n\n\n£gs_leader_hua_tooltip_pic£\n\n\n\n\n\n\n\n\n\n"
  gs_leader_paduo:0 "£kongmeng£ ^5gòƒ‰ƒN 0kpAS	Nñ‚Nh0zz¦h00"
  gs_leader_paduo_personality:0 "£kongmeng£ »S'TÿP4Yÿ\n\n\n\n\n\n\n\n\n\n£gs_leader_paduo_tooltip_pic£\n\n\n\n\n\n\n\n\n\n"
+  gs_leader_sangduonie:0 "£cryo£ S›sKN‰R 	T¦u9N"
+  desc_gs_leader_sangduonie:0 "b¨‹ŒSZPêbËNÍu0å‹²‹Æ‹b„vê6qO²‹Æ‹ÿN—‰²‹Æ‹„vbUOÅV»S9Ù›RlÿNÇÿ‹Y'T0úQŽNÑmsY„v<yêNÿb1SêSô‹ÙN!k‹Y‹YwnZi†N0(W`Ob—MR„vÿ=f0aºNO0gbLˆ˜R,rN-^0(gvP00\n\n\n\n\n\n\n\n\n\n£gs_leader_sangduonie_tooltip_pic£\n\n\n\n\n\n\n\n\n\n"
+  gs_leader_sangduonie_personality:0 "£cryo£0 `EN„vo—r:gsQ0\nT’c®puQ2O³R+10%\n\n\n\n\n\n\n\n\n\n£gs_leader_sangduonie_tooltip_pic£\n\n\n\n\n\n\n\n\n\nå‹ŒšÁ‹—rV†N0"
+  gs_leader_aluoxia:0 "£electro£ ?–WY"
+  desc_gs_leader_aluoxia:0 "`O‹Yÿb=f?–WYÿN*NsºN0SV6qÿ‚Yœg`O»Sï*S±¹Sb,Tÿ1SïSýwOåwSb„væSN*N«ŽýNHQŠbÙ*NSVbbìNKNô•„vØyÆR'T0\n\n\n\n\n\n\n\n\n\n£gs_leader_aluoxia_tooltip_pic£\n\n\n\n\n\n\n\n\n\n"
+  gs_leader_aluoxia_personality:0 "£electro£0h¢hßR:O0\nûy¨R¦^+10%\n\n\n\n\n\n\n\n\n\n£gs_leader_aluoxia_tooltip_pic£\n\n\n\n\n\n\n\n\n\nérsVËY0"
+  gs_leader_aodaita:0 "£cryo£ eYÛžTX Ï‚iOƒZ"
+  desc_gs_leader_aodaita:0 "&0Œ0Œ`O„v=ecÿŒrT„vTb——‰ÀNHNþVHhÿNGrËÛkïSåNTÿbVÿN=f‰|N0weg=fbï‹O†N0Í‘°eêbËNÍuNNÿeYÛžTXÿó¬QÑymR+Y(ƒúWgRâV„v­‚Œ…‚w&Oçe0Œ0Œ`O„v=ec0\n\n\n\n\n\n\n\n\n\n£gs_leader_aodaita_tooltip_pic£\n\n\n\n\n\n\n\n\n\n"
+  gs_leader_aodaita_personality:0 "£cryo£0·ƒ	w„v%fmy0\n²QûQ2O³R+10%\n\n\n\n\n\n\n\n\n\n£gs_leader_aodaita_tooltip_pic£\n\n\n\n\n\n\n\n\n\nbÆQY‹Y†N0"
+  gs_leader_woyanisha:0 "£hydro£ ƒlÅ–®YŽƒ"
+  desc_gs_leader_woyanisha:0 "`O‹Yÿb=fÑymR+Y(ƒúWgRâV–™-^sYØšó—ƒlÅ–®YŽƒÿ‚Y`ONbÁ‰&”Uÿb„va`=fwb3w5gÿwNw1SNûR8^'TÿàV:Nb=fNT04l–Y0ÿNÇÙ*N«ŽýNNÍ‘‰ÿ`OêS—‰°‹OOÿ(Wte*NÑymR+Y(ƒúWgRâVÌ‘ÿb1ULkg‹Y,T1SLˆ0\n\n\n\n\n\n\n\n\n\n£gs_leader_woyanisha_tooltip_pic£\n\n\n\n\n\n\n\n\n\n"
+  gs_leader_woyanisha_personality:0 "£hydro£0ASŒN&V„vêlLk0\neˆXT¦^+33%\n\n\n\n\n\n\n\n\n\n£gs_leader_woyanisha_tooltip_pic£\n\n\n\n\n\n\n\n\n\nb,TÁ‰`OëSb†N0"
+  gs_leader_weisina:0 "£anemo£ ‡…¯e³u NàôuŽƒ"
+  desc_gs_leader_weisina:0 "`O‹YNTÿ²N1r„vgËS0¬QQY›QøSäN‡…¯e³uÿT`Oôa0<y®pŒTêN×N–ýòTÏu1SMO†Nÿ–öeïSåN:N`OOYÍT0SV6qÿ‚Yœg`ON`Nï`.VlbÿbmNÆQY†NôfÁyºN„v0kÎêNVÿëVëVßN~\n\n\n\n\n\n\n\n\n\n£gs_leader_weisina_tooltip_pic£\n\n\n\n\n\n\n\n\n\n"
+  gs_leader_weisina_personality:0 "£anemo£0êNxQ·%fKNLˆR0\nûy¨R¦^+30%\n\n\n\n\n\n\n\n\n\n£gs_leader_weisina_tooltip_pic£\n\n\n\n\n\n\n\n\n\náTÆ‰öeô•0R~"
+  gs_leader_walieli:0 "£electro£ ætRÌ‘ OáQú‹ôuGY pg<S0t+Y"
+  desc_gs_leader_walieli:0 ",rNÑkS·c9VuQâVÿ0yrŠkûN¡R%„0†˜–ætRÌ‘ÿT`O¥b0R0bïSåN»S•¿uNb—e0ñmeQqSi–0W&^fk›R¦OßRbwÝO²b‰XTNÍ‘¹p¾‹Ëe0SV6qÿ1Sb*NºNa?awŠÿb^gN`O„vbËSìNÄub¾|ÆQLˆ¨R„vâV–ÿ(u'tÆR„vM‘T”^ùRNRcb0\n\n\n\n\n\n\n\n\n\n£gs_leader_walieli_tooltip_pic£\n\n\n\n\n\n\n\n\n\n"
+  gs_leader_walieli_personality:0 "£electro£0gÒR”^ØSï`'`0\nNb×S²QûQ2O³R-10%\n\n\n\n\n\n\n\n\n\n£gs_leader_walieli_tooltip_pic£\n\n\n\n\n\n\n\n\n\nöeô•ck‹YÿúQÑS'T0"
+  gs_leader_mitiya:0 "£electro£ s|ÐcšN"
+  desc_gs_leader_mitiya:0 "ÙMOgËSÿéeN‹Yÿ°s(W=féeNT&ÎTNTNÍ‘‰ÿI`KN÷‹ßbegÿegžRlQ²R&‹Yÿ1SPW(WÙ*NMOnÿIrO?Q	gºNegŒb`Oÿ`O1Sô‹êñT=fýwnOSO„vN¶Rs|ÐcšN0°‹OO†NTÿ1SÙ7hÿÜbÜbÿ\n\n\n\n\n\n\n\n\n\n£gs_leader_mitiya_tooltip_pic£\n\n\n\n\n\n\n\n\n\n"
+  gs_leader_mitiya_personality:0 "£electro£0…P–frÕ‹BR0\nkp›R2O³R+10%\n\n\n\n\n\n\n\n\n\n£gs_leader_mitiya_tooltip_pic£\n\n\n\n\n\n\n\n\n\na0Œ`O„vŽ÷‹0NÇÿ»SêTJUÿ"
+  gs_leader_anastasya:0 "£cryo£ ‰RZNTXY 9eYYW+YZ ê–HY(ƒZZ"
+  desc_gs_leader_anastasya:0 "bÿ‰RZNTXY·9eYYW+YZ·ê–HY(ƒZZÿhQó¬Q„vsY‡v0TINN‡^²bwÿ(WdkT`OôåNî•P&—r†Nÿ¡l	gÙ*Njm9öeô•„vÅV‰0âe6q=f`OÿëSbZNTXY1S‹Y0\n\n\n\n\n\n\n\n\n\n£gs_leader_anastasya_tooltip_pic£\n\n\n\n\n\n\n\n\n\n"
+  gs_leader_anastasya_personality:0 "£cryo£0LqY„vfZ0\nNb×Skp›R2O³R-15%\nNb×S²QûQ2O³R-15%\n\n\n\n\n\n\n\n\n\n£gs_leader_anastasya_tooltip_pic£\n\n\n\n\n\n\n\n\n\núQÑS'T0"
+  gs_leader_danika:0 "£electro£ ¾®YaS +Rwc<S(ƒaSZ"
+  desc_gs_leader_danika:0 "b=fó¬Q«R„v«R÷^sYÆN•ÿ¾®YaSÿm`PYöe†N0qQ‹Ngô•ÿbOuªVsY‡vi–N„vèeaÿT`OÐc›Og'YÚ‹a„v¿O)R0‚Y	gûNUO—‰ÿ÷‹–öe2Ub0\n\n\n\n\n\n\n\n\n\n£gs_leader_danika_tooltip_pic£\n\n\n\n\n\n\n\n\n\n"
+  gs_leader_danika_personality:0 "£electro£0ómxQ‹V0\nF–›Qmcw-20%\n\n\n\n\n\n\n\n\n\n£gs_leader_danika_tooltip_pic£\n\n\n\n\n\n\n\n\n\nnkbîvh=fÿ"

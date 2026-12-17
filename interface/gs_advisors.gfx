@@ -1892,4 +1892,148 @@ spriteTypes = {
         effectFile = "gfx/FX/buttonstate.lua"
         loadType = "INGAME"
     }
+		spriteType = {
+			name = "GFX_advisor_gs_advisor_sangduonie"
+			texturefile = "gfx//interface//advisors//gs_advisor_sangduonie.dds"
+			noOfFrames = 1
+			norefcount = yes
+			effectFile = "gfx/FX/buttonstate.lua"
+			loadType = "INGAME"
+		}
+		spriteType = {
+			name = "GFX_advisor_gs_advisor_sangduonie_female"
+			texturefile = "gfx//interface//advisors//gs_advisor_sangduonie_female.dds"
+			noOfFrames = 1
+			norefcount = yes
+			effectFile = "gfx/FX/buttonstate.lua"
+			loadType = "INGAME"
+		}
+		spriteType = {
+			name = "GFX_advisor_gs_advisor_aluoxia"
+			texturefile = "gfx//interface//advisors//gs_advisor_aluoxia.dds"
+			noOfFrames = 1
+			norefcount = yes
+			effectFile = "gfx/FX/buttonstate.lua"
+			loadType = "INGAME"
+		}
+		spriteType = {
+			name = "GFX_advisor_gs_advisor_aluoxia_female"
+			texturefile = "gfx//interface//advisors//gs_advisor_aluoxia_female.dds"
+			noOfFrames = 1
+			norefcount = yes
+			effectFile = "gfx/FX/buttonstate.lua"
+			loadType = "INGAME"
+		}
+		spriteType = {
+			name = "GFX_advisor_gs_advisor_aodaita"
+			texturefile = "gfx//interface//advisors//gs_advisor_aodaita.dds"
+			noOfFrames = 1
+			norefcount = yes
+			effectFile = "gfx/FX/buttonstate.lua"
+			loadType = "INGAME"
+		}
+		spriteType = {
+			name = "GFX_advisor_gs_advisor_aodaita_female"
+			texturefile = "gfx//interface//advisors//gs_advisor_aodaita_female.dds"
+			noOfFrames = 1
+			norefcount = yes
+			effectFile = "gfx/FX/buttonstate.lua"
+			loadType = "INGAME"
+		}
+		spriteType = {
+			name = "GFX_advisor_gs_advisor_woyanisha"
+			texturefile = "gfx//interface//advisors//gs_advisor_woyanisha.dds"
+			noOfFrames = 1
+			norefcount = yes
+			effectFile = "gfx/FX/buttonstate.lua"
+			loadType = "INGAME"
+		}
+		spriteType = {
+			name = "GFX_advisor_gs_advisor_woyanisha_female"
+			texturefile = "gfx//interface//advisors//gs_advisor_woyanisha_female.dds"
+			noOfFrames = 1
+			norefcount = yes
+			effectFile = "gfx/FX/buttonstate.lua"
+			loadType = "INGAME"
+		}
+		spriteType = {
+			name = "GFX_advisor_gs_advisor_weisina"
+			texturefile = "gfx//interface//advisors//gs_advisor_weisina.dds"
+			noOfFrames = 1
+			norefcount = yes
+			effectFile = "gfx/FX/buttonstate.lua"
+			loadType = "INGAME"
+		}
+		spriteType = {
+			name = "GFX_advisor_gs_advisor_weisina_female"
+			texturefile = "gfx//interface//advisors//gs_advisor_weisina_female.dds"
+			noOfFrames = 1
+			norefcount = yes
+			effectFile = "gfx/FX/buttonstate.lua"
+			loadType = "INGAME"
+		}
+		spriteType = {
+			name = "GFX_advisor_gs_advisor_walieli"
+			texturefile = "gfx//interface//advisors//gs_advisor_walieli.dds"
+			noOfFrames = 1
+			norefcount = yes
+			effectFile = "gfx/FX/buttonstate.lua"
+			loadType = "INGAME"
+		}
+		spriteType = {
+			name = "GFX_advisor_gs_advisor_walieli_female"
+			texturefile = "gfx//interface//advisors//gs_advisor_walieli_female.dds"
+			noOfFrames = 1
+			norefcount = yes
+			effectFile = "gfx/FX/buttonstate.lua"
+			loadType = "INGAME"
+		}
+		spriteType = {
+			name = "GFX_advisor_gs_advisor_mitiya"
+			texturefile = "gfx//interface//advisors//gs_advisor_mitiya.dds"
+			noOfFrames = 1
+			norefcount = yes
+			effectFile = "gfx/FX/buttonstate.lua"
+			loadType = "INGAME"
+		}
+		spriteType = {
+			name = "GFX_advisor_gs_advisor_mitiya_female"
+			texturefile = "gfx//interface//advisors//gs_advisor_mitiya_female.dds"
+			noOfFrames = 1
+			norefcount = yes
+			effectFile = "gfx/FX/buttonstate.lua"
+			loadType = "INGAME"
+		}
+		spriteType = {
+			name = "GFX_advisor_gs_advisor_anastasya"
+			texturefile = "gfx//interface//advisors//gs_advisor_anastasya.dds"
+			noOfFrames = 1
+			norefcount = yes
+			effectFile = "gfx/FX/buttonstate.lua"
+			loadType = "INGAME"
+		}
+		spriteType = {
+			name = "GFX_advisor_gs_advisor_anastasya_female"
+			texturefile = "gfx//interface//advisors//gs_advisor_anastasya_female.dds"
+			noOfFrames = 1
+			norefcount = yes
+			effectFile = "gfx/FX/buttonstate.lua"
+			loadType = "INGAME"
+		}
+		spriteType = {
+			name = "GFX_advisor_gs_advisor_danika"
+			texturefile = "gfx//interface//advisors//gs_advisor_danika.dds"
+			noOfFrames = 1
+			norefcount = yes
+			effectFile = "gfx/FX/buttonstate.lua"
+			loadType = "INGAME"
+		}
+		spriteType = {
+			name = "GFX_advisor_gs_advisor_danika_female"
+			texturefile = "gfx//interface//advisors//gs_advisor_danika_female.dds"
+			noOfFrames = 1
+			norefcount = yes
+			effectFile = "gfx/FX/buttonstate.lua"
+			loadType = "INGAME"
+		}
 }

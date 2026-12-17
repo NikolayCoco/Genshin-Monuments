@@ -1573,3 +1573,113 @@ gs_peiou_skirk_personality = {#丝柯克
     #修正
     range = 0.5
 }
+gs_peiou_sangduonie_personality = {#小玛丽安
+	allow = { always = no }
+	
+	chance = {
+		modifier = {
+			factor = -2
+		}
+	}
+
+	#修正
+	idea_cost = -0.1
+}
+gs_peiou_aluoxia_personality = {#阿罗夏
+	allow = { always = no }
+	
+	chance = {
+		modifier = {
+			factor = -2
+		}
+	}
+
+	#修正
+	global_spy_defence = 0.25
+}
+gs_peiou_aodaita_personality = {#奥黛塔
+	allow = { always = no }
+	
+	chance = {
+		modifier = {
+			factor = -2
+		}
+	}
+
+	#修正
+	global_unrest = -2
+}
+gs_peiou_woyanisha_personality = {#沃雅妮莎
+	allow = { always = no }
+	
+	chance = {
+		modifier = {
+			factor = -2
+		}
+	}
+
+	#修正
+	land_attrition = -0.2
+}
+gs_peiou_weisina_personality = {#薇斯纳
+	allow = { always = no }
+	
+	chance = {
+		modifier = {
+			factor = -2
+		}
+	}
+
+	#修正
+	army_tradition = 0.1
+}
+gs_peiou_walieli_personality = {#瓦列里 伊凡诺维奇
+	allow = { always = no }
+	
+	chance = {
+		modifier = {
+			factor = -2
+		}
+	}
+
+	#修正
+	land_attrition = -0.2
+}
+gs_peiou_mitiya_personality = {#米提亚
+	allow = { always = no }
+	
+	chance = {
+		modifier = {
+			factor = -2
+		}
+	}
+
+	#修正
+	technology_cost = -0.1
+}
+gs_peiou_anastasya_personality = {#安娜丝塔夏 费奥多罗夫娜
+	allow = { always = no }
+	
+	chance = {
+		modifier = {
+			factor = -2
+		}
+	}
+
+	#修正
+	administrative_efficiency = 0.1
+	global_unrest = -2
+}
+gs_peiou_danika_personality = {#达妮卡
+	allow = { always = no }
+	
+	chance = {
+		modifier = {
+			factor = -2
+		}
+	}
+
+	#修正
+	global_unrest = -2
+}
+

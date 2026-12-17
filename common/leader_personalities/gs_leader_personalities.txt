@@ -814,3 +814,41 @@ gs_leader_paduo_personality = {
 	movement_speed = 1
 	morale_damage_received = -1
 }
+gs_leader_sangduonie_personality = {
+	allow = { always = no }
+	backrow_artillery_damage = 0.1
+}
+gs_leader_aluoxia_personality = {
+	allow = { always = no }
+	movement_speed = 0.1
+}
+gs_leader_aodaita_personality = {
+	allow = { always = no }
+	shock_damage = 0.1
+}
+gs_leader_woyanisha_personality = {
+	allow = { always = no }
+	reinforce_speed = 0.33
+}
+gs_leader_weisina_personality = {
+	allow = { always = no }
+	movement_speed = 0.3
+}
+gs_leader_walieli_personality = {
+	allow = { always = no }
+	shock_damage_received = -0.1
+}
+gs_leader_mitiya_personality = {
+	allow = { always = no }
+	fire_damage = 0.1
+}
+gs_leader_anastasya_personality = {
+	allow = { always = no }
+	fire_damage_received = -0.15
+	shock_damage_received = -0.15
+}
+gs_leader_danika_personality = {
+	allow = { always = no }
+	land_attrition = -0.2
+}
+

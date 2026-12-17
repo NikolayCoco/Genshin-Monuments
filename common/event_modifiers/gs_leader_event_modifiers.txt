@@ -734,3 +734,49 @@ gs_leader_hua = {
 gs_leader_paduo = {
 	free_leader_pool = 1
 }
+gs_leader_sangduonie = {
+	free_leader_pool = 1
+	estate_genshin_influence_modifier = 0.01
+	estate_genshin_loyalty_modifier =  0.01
+}
+gs_leader_aluoxia = {
+	free_leader_pool = 1
+	estate_genshin_influence_modifier = 0.01
+	estate_genshin_loyalty_modifier =  0.01
+}
+gs_leader_aodaita = {
+	free_leader_pool = 1
+	estate_genshin_influence_modifier = 0.01
+	estate_genshin_loyalty_modifier =  0.01
+}
+gs_leader_woyanisha = {
+	free_leader_pool = 1
+	estate_genshin_influence_modifier = 0.01
+	estate_genshin_loyalty_modifier =  0.01
+}
+gs_leader_weisina = {
+	free_leader_pool = 1
+	estate_genshin_influence_modifier = 0.01
+	estate_genshin_loyalty_modifier =  0.01
+}
+gs_leader_walieli = {
+	free_leader_pool = 1
+	estate_genshin_influence_modifier = 0.01
+	estate_genshin_loyalty_modifier =  0.01
+}
+gs_leader_mitiya = {
+	free_leader_pool = 1
+	estate_genshin_influence_modifier = 0.01
+	estate_genshin_loyalty_modifier =  0.01
+}
+gs_leader_anastasya = {
+	free_leader_pool = 1
+	estate_genshin_influence_modifier = 0.01
+	estate_genshin_loyalty_modifier =  0.01
+}
+gs_leader_danika = {
+	free_leader_pool = 1
+	estate_genshin_influence_modifier = 0.01
+	estate_genshin_loyalty_modifier =  0.01
+}
+

@@ -625,6 +625,42 @@ country_decisions = {
 					has_country_modifier = gs_leader_paduo
 					NOT = { has_leader = "£kongmeng£ ^5gòƒ‰ƒN 0kpAS	Nñ‚Nh0zz¦h00" }
 				}
+				AND = {
+					has_country_modifier = gs_leader_sangduonie
+					NOT = { has_leader = "£cryo£ S›sKN‰R 	T¦u9N 00(gvP0 QhY…m0" }
+				}
+				AND = {
+					has_country_modifier = gs_leader_aluoxia
+					NOT = { has_leader = "£electro£ ?–WY 00LwNsKb00" }
+				}
+				AND = {
+					has_country_modifier = gs_leader_aodaita
+					NOT = { has_leader = "£cryo£ eYÛTX Ï‚iOƒZ 00­‚Œ…‚w00" }
+				}
+				AND = {
+					has_country_modifier = gs_leader_woyanisha
+					NOT = { has_leader = "£hydro£ ƒlÅ–®Yƒ 00–™-^sYØšó—00" }
+				}
+				AND = {
+					has_country_modifier = gs_leader_weisina
+					NOT = { has_leader = "£anemo£ ‡…¯e³u Nàôuƒ 00¬QQY›QøSäN00" }
+				}
+				AND = {
+					has_country_modifier = gs_leader_walieli
+					NOT = { has_leader = "£electro£ ætRÌ‘ OáQú‹ôuGY pg<S0t+Y 00yrŠkûN¡R%„0†˜–0" }
+				}
+				AND = {
+					has_country_modifier = gs_leader_mitiya
+					NOT = { has_leader = "£electro£ s|ĞcšN 00ıwnOSO0Œ˜î•0" }
+				}
+				AND = {
+					has_country_modifier = gs_leader_anastasya
+					NOT = { has_leader = "£cryo£ ‰RZNTXY 9eYYW+YZ ê–HY(ƒZZ 00°QKNsY‡v00" }
+				}
+				AND = {
+					has_country_modifier = gs_leader_danika
+					NOT = { has_leader = "£electro£ ¾®YaS +Rwc<S(ƒaSZ 00«R÷^sYÆN•00" }
+				}
 			}
 		}
 		allow = {
@@ -2908,6 +2944,147 @@ country_decisions = {
 					trait = gs_leader_paduo_personality
 				}
 				custom_tooltip = gs_leader_paduo_personality
+			}
+			if = {
+				limit = {
+					has_country_modifier = gs_leader_sangduonie
+					NOT = { has_leader = "£cryo£ S›sKN‰R 	T¦u9N 00(gvP0 QhY…m0" }
+				}
+				define_general = {
+					shock = 6
+					fire = 7
+					manuever = 6
+					siege = 7
+					name = "£cryo£ S›sKN‰R 	T¦u9N 00(gvP0 QhY…m0"
+					female = yes
+					trait = gs_leader_sangduonie_personality
+				}
+				custom_tooltip = gs_leader_sangduonie_personality
+			}
+			if = {
+				limit = {
+					has_country_modifier = gs_leader_aluoxia
+					NOT = { has_leader = "£electro£ ?–WY 00LwNsKb00" }
+				}
+				define_general = {
+					shock = 5
+					fire = 6
+					manuever = 6
+					siege = 5
+					name = "£electro£ ?–WY 00LwNsKb00"
+					trait = gs_leader_aluoxia_personality
+				}
+				custom_tooltip = gs_leader_aluoxia_personality
+			}
+			if = {
+				limit = {
+					has_country_modifier = gs_leader_aodaita
+					NOT = { has_leader = "£cryo£ eYÛTX Ï‚iOƒZ 00­‚Œ…‚w00" }
+				}
+				define_general = {
+					shock = 7
+					fire = 6
+					manuever = 7
+					siege = 6
+					name = "£cryo£ eYÛTX Ï‚iOƒZ 00­‚Œ…‚w00"
+					female = yes
+					trait = gs_leader_aodaita_personality
+				}
+				custom_tooltip = gs_leader_aodaita_personality
+			}
+			if = {
+				limit = {
+					has_country_modifier = gs_leader_woyanisha
+					NOT = { has_leader = "£hydro£ ƒlÅ–®Yƒ 00–™-^sYØšó—00" }
+				}
+				define_general = {
+					shock = 6
+					fire = 6
+					manuever = 7
+					siege = 7
+					name = "£hydro£ ƒlÅ–®Yƒ 00–™-^sYØšó—00"
+					female = yes
+					trait = gs_leader_woyanisha_personality
+				}
+				custom_tooltip = gs_leader_woyanisha_personality
+			}
+			if = {
+				limit = {
+					has_country_modifier = gs_leader_weisina
+					NOT = { has_leader = "£anemo£ ‡…¯e³u Nàôuƒ 00¬QQY›QøSäN00" }
+				}
+				define_general = {
+					shock = 7
+					fire = 7
+					manuever = 6
+					siege = 6
+					name = "£anemo£ ‡…¯e³u Nàôuƒ 00¬QQY›QøSäN00"
+					female = yes
+					trait = gs_leader_weisina_personality
+				}
+				custom_tooltip = gs_leader_weisina_personality
+			}
+			if = {
+				limit = {
+					has_country_modifier = gs_leader_walieli
+					NOT = { has_leader = "£electro£ ætRÌ‘ OáQú‹ôuGY pg<S0t+Y 00yrŠkûN¡R%„0†˜–0" }
+				}
+				define_general = {
+					shock = 6
+					fire = 5
+					manuever = 5
+					siege = 6
+					name = "£electro£ ætRÌ‘ OáQú‹ôuGY pg<S0t+Y 00yrŠkûN¡R%„0†˜–0"
+					trait = gs_leader_walieli_personality
+				}
+				custom_tooltip = gs_leader_walieli_personality
+			}
+			if = {
+				limit = {
+					has_country_modifier = gs_leader_mitiya
+					NOT = { has_leader = "£electro£ s|ĞcšN 00ıwnOSO0Œ˜î•0" }
+				}
+				define_general = {
+					shock = 6
+					fire = 7
+					manuever = 7
+					siege = 6
+					name = "£electro£ s|ĞcšN 00ıwnOSO0Œ˜î•0"
+					trait = gs_leader_mitiya_personality
+				}
+				custom_tooltip = gs_leader_mitiya_personality
+			}
+			if = {
+				limit = {
+					has_country_modifier = gs_leader_anastasya
+					NOT = { has_leader = "£cryo£ ‰RZNTXY 9eYYW+YZ ê–HY(ƒZZ 00°QKNsY‡v00" }
+				}
+				define_general = {
+					shock = 7
+					fire = 8
+					manuever = 7
+					siege = 8
+					name = "£cryo£ ‰RZNTXY 9eYYW+YZ ê–HY(ƒZZ 00°QKNsY‡v00"
+					female = yes
+					trait = gs_leader_anastasya_personality
+				}
+				custom_tooltip = gs_leader_anastasya_personality
+			}
+			if = {
+				limit = {
+					has_country_modifier = gs_leader_danika
+					NOT = { has_leader = "£electro£ ¾®YaS +Rwc<S(ƒaSZ 00«R÷^sYÆN•00" }
+				}
+				define_general = {
+					shock = 7
+					fire = 6
+					manuever = 7
+					siege = 6
+					name = "£electro£ ¾®YaS +Rwc<S(ƒaSZ 00«R÷^sYÆN•00"
+					female = yes
+					trait = gs_leader_danika_personality
+				}
+				custom_tooltip = gs_leader_danika_personality
 			}
 		}
 		ai_will_do = {

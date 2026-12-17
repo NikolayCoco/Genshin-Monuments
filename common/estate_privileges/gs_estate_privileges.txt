@@ -276,10 +276,10 @@ estate_genshin_vision_cryo = {
 
 	is_valid = { has_estate_privilege = estate_genshin_base }
 	can_select = {
-		#OR = {
+		OR = {
 			gs_has_gs_leader_with_vision_cryo = yes
-			#	has_country_modifier = gs_leader_
-		#}
+			has_country_modifier = gs_leader_anastasya
+		}
 	}
 
 	benefits = {
@@ -288,16 +288,16 @@ estate_genshin_vision_cryo = {
 		land_attrition = -0.15
 		naval_attrition = -0.15
 	}
-	#conditional_modifier = {
-	#	trigger = { has_country_modifier = gs_leader_ }
-	#	modifier = {
-	#		global_monthly_devastation = -0.1
-	#		global_prosperity_growth = 0.1
-	#		land_attrition = -0.15
-	#		naval_attrition = -0.15
-	#	}
-	#	is_bad = no
-	#}
+	conditional_modifier = {
+		trigger = { has_country_modifier = gs_leader_anastasya }
+		modifier = {
+			global_monthly_devastation = -0.1
+			global_prosperity_growth = 0.1
+			land_attrition = -0.15
+			naval_attrition = -0.15
+		}
+		is_bad = no
+	}
 
 	ai_will_do = { factor = 1000 }
 }

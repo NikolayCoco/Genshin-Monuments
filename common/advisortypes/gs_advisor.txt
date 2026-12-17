@@ -1542,4 +1542,121 @@ gs_advisor_skirk = { #丝柯克
     chance = { factor = 0 }
     ai_will_do = { factor = 0 }
 }
+gs_advisor_sangduonie = { #小玛丽安 吉约丹
+	monarch_power = ADM
+	allow_only_female = yes
+
+	technology_cost = -0.1
+	skill_scaled_modifier = {
+		modifier = {
+			meritocracy = 0.5
+		}
+	}
+	chance = { factor = 0 }
+	ai_will_do = { factor = 0 }
+}
+gs_advisor_aluoxia = { #阿罗夏
+	monarch_power = DIP
+	allow_only_male = yes
+
+	spy_offence = 0.2
+	skill_scaled_modifier = {
+		modifier = {
+			meritocracy = 0.5
+		}
+	}
+	chance = { factor = 0 }
+	ai_will_do = { factor = 0 }
+}
+gs_advisor_aodaita = { #奥黛塔 苏佩茜娃
+	monarch_power = DIP
+	allow_only_female = yes
+
+	improve_relation_modifier = 0.2
+	skill_scaled_modifier = {
+		modifier = {
+			meritocracy = 0.5
+		}
+	}
+	chance = { factor = 0 }
+	ai_will_do = { factor = 0 }
+}
+gs_advisor_woyanisha = { #沃雅妮莎
+	monarch_power = DIP
+	allow_only_female = yes
+
+	global_unrest = -2
+	skill_scaled_modifier = {
+		modifier = {
+			meritocracy = 0.5
+		}
+	}
+	chance = { factor = 0 }
+	ai_will_do = { factor = 0 }
+}
+gs_advisor_weisina = { #薇斯纳 丝翠维莎
+	monarch_power = MIL
+	allow_only_female = yes
+
+	morale_damage = 0.1
+	skill_scaled_modifier = {
+		modifier = {
+			meritocracy = 0.5
+		}
+	}
+	chance = { factor = 0 }
+	ai_will_do = { factor = 0 }
+}
+gs_advisor_walieli = { #瓦列里 伊凡诺维奇 杰尼索夫
+	monarch_power = MIL
+	allow_only_male = yes
+
+	global_defender_dice_roll_bonus = 1
+	skill_scaled_modifier = {
+		modifier = {
+			meritocracy = 0.5
+		}
+	}
+	chance = { factor = 0 }
+	ai_will_do = { factor = 0 }
+}
+gs_advisor_mitiya = { #米提亚
+	monarch_power = ADM
+	allow_only_male = yes
+
+	all_power_cost = -0.05
+	skill_scaled_modifier = {
+		modifier = {
+			meritocracy = 0.5
+		}
+	}
+	chance = { factor = 0 }
+	ai_will_do = { factor = 0 }
+}
+gs_advisor_anastasya = { #安娜丝塔夏 费奥多罗夫娜 雪奈茨娜娅
+	monarch_power = ADM
+	allow_only_female = yes
+
+	administrative_efficiency = 0.05
+	skill_scaled_modifier = {
+		modifier = {
+			meritocracy = 0.5
+		}
+	}
+	chance = { factor = 0 }
+	ai_will_do = { factor = 0 }
+}
+gs_advisor_danika = { #达妮卡 别捷尼茨卡娅
+	monarch_power = MIL
+	allow_only_female = yes
+
+	reinforce_cost_modifier = -0.2
+	skill_scaled_modifier = {
+		modifier = {
+			meritocracy = 0.5
+		}
+	}
+	chance = { factor = 0 }
+	ai_will_do = { factor = 0 }
+}
 

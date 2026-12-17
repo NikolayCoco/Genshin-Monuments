@@ -873,4 +873,49 @@ spriteTypes = {
 		texturefile = "gfx/interface/desc/Paimon_treasury.png"
 		legacy_lazy_load = no
 	}
+		spriteType = { #小玛丽安
+			name = "GFX_text_gs_leader_sangduonie_tooltip_pic"
+			texturefile = "gfx/interface/leader/gs_leader_sangduonie_pic.png"
+			legacy_lazy_load = no
+		}
+		spriteType = { #阿罗夏
+			name = "GFX_text_gs_leader_aluoxia_tooltip_pic"
+			texturefile = "gfx/interface/leader/gs_leader_aluoxia_pic.png"
+			legacy_lazy_load = no
+		}
+		spriteType = { #奥黛塔
+			name = "GFX_text_gs_leader_aodaita_tooltip_pic"
+			texturefile = "gfx/interface/leader/gs_leader_aodaita_pic.png"
+			legacy_lazy_load = no
+		}
+		spriteType = { #沃雅妮莎
+			name = "GFX_text_gs_leader_woyanisha_tooltip_pic"
+			texturefile = "gfx/interface/leader/gs_leader_woyanisha_pic.png"
+			legacy_lazy_load = no
+		}
+		spriteType = { #薇斯纳
+			name = "GFX_text_gs_leader_weisina_tooltip_pic"
+			texturefile = "gfx/interface/leader/gs_leader_weisina_pic.png"
+			legacy_lazy_load = no
+		}
+		spriteType = { #瓦列里 伊凡诺维奇
+			name = "GFX_text_gs_leader_walieli_tooltip_pic"
+			texturefile = "gfx/interface/leader/gs_leader_walieli_pic.png"
+			legacy_lazy_load = no
+		}
+		spriteType = { #米提亚
+			name = "GFX_text_gs_leader_mitiya_tooltip_pic"
+			texturefile = "gfx/interface/leader/gs_leader_mitiya_pic.png"
+			legacy_lazy_load = no
+		}
+		spriteType = { #安娜丝塔夏 费奥多罗夫娜
+			name = "GFX_text_gs_leader_anastasya_tooltip_pic"
+			texturefile = "gfx/interface/leader/gs_leader_anastasya_pic.png"
+			legacy_lazy_load = no
+		}
+		spriteType = { #达妮卡
+			name = "GFX_text_gs_leader_danika_tooltip_pic"
+			texturefile = "gfx/interface/leader/gs_leader_danika_pic.png"
+			legacy_lazy_load = no
+		}
 }
