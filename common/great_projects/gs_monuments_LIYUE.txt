@@ -1842,12 +1842,12 @@ qingce = {	#轻策庄
 				trade_efficiency = 0.2
 				merchants = 1
 			}
+		}
 		on_upgraded = {
 			add_base_tax = 1
 			add_base_production = 1
 			add_base_manpower = 1
 			}
-		}
 	}
 	tier_3 = {
 		upgrade_time = {
@@ -1876,6 +1876,7 @@ qingce = {	#轻策庄
 				trade_efficiency = 0.3
 				merchants = 2
 			}
+		}
 		on_upgraded = {
 			add_base_tax = 1
 			add_base_production = 1
@@ -1917,7 +1918,6 @@ qingce = {	#轻策庄
 				province_event = {
 					id = gs_qiguan_shengfen_liyue_mingzi_events.8
 				}
-			}
 			}
 		}
 	}
