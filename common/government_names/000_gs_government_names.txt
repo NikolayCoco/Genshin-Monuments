@@ -141,3 +141,21 @@ THE_YONGSHILETU = {
 		has_ruler_flag = gs_ruler_ailixiya
 	}
 }
+
+THE_SNEZHNAYA = {
+	rank = {
+		1 = SNEZHNAYA
+		2 = SNEZHNAYA
+		3 = SNEZHNAYA
+	}
+
+	ruler_female = {
+		1 = ANASTASYA
+		2 = ANASTASYA
+		3 = ANASTASYA
+	}
+
+	trigger = {
+		has_ruler_flag = gs_ruler_anastasya
+	}
+}

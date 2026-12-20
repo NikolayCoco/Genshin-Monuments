@@ -247,3 +247,19 @@ god_of_zibai_personality = {
 	#gift_chance = 65
 	#alliance_acceptance = 10
 }
+
+# 至冬：安娜丝塔夏（慈爱之神）= 原版立法者的修正 + 原版鼓舞人心的修正。
+# 只挂 3 个统治者特质：immortal_personality + god_of_anastasya_personality + iron_crowned_personality。
+god_of_anastasya_personality = {
+	allow = { always = no }
+
+	chance = {
+		modifier = {
+			factor = -1
+		}
+	}
+
+	#修正 = 立法者（lawgiver：global_autonomy = -0.05）+ 鼓舞人心（inspiring leader：land_morale = 0.05）
+	global_autonomy = -0.05
+	land_morale = 0.05
+}

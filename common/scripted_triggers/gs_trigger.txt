@@ -89,6 +89,7 @@ gs_is_gs_nation = {
 		has_ruler_flag = gs_ruler_funingna
 		has_ruler_flag = gs_ruler_maweika
 		has_ruler_flag = gs_ruler_columbina
+		has_ruler_flag = gs_ruler_anastasya
 	}
 }
 
@@ -101,6 +102,7 @@ gs_is_gs_nation_ai_set = {
 		has_country_flag = gs_ruler_funingna_ai_set
 		has_country_flag = gs_ruler_maweika_ai_set
 		has_country_flag = gs_ruler_columbina_ai_set
+		has_country_flag = gs_ruler_anastasya_ai_set
 	}
 }
 

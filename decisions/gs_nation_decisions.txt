@@ -488,6 +488,67 @@ country_decisions = {
 			}
 		}
 	}
+	gs_set_ruler_anastasya = {
+		color = { 128 255 255 }
+		major = no
+		potential = {
+			gs_happy_mod_trigger = yes
+			has_country_modifier = gs_leader_anastasya
+			NOT = { has_ruler_flag = gs_ruler_anastasya }
+		}
+		allow = {
+			always = yes
+		}
+		effect = {
+			remove_heir = { allow_new_heir = no }
+			define_ruler = {
+				name = "£cryo£ âRZNTXY 9çeYYW+YZ"
+				dynasty = "ÍñHY(ÉZZ"
+				culture = ROOT
+				religion = ROOT
+				adm = 6
+				dip = 6
+				mil = 6
+				age = 6000
+				birth_date = -4556.12.22
+				claim = 100
+				female = yes
+				fixed = yes
+			}
+			hidden_effect = {
+				add_ruler_personality = immortal_personality
+				add_ruler_personality = god_of_anastasya_personality
+				add_ruler_personality = iron_crowned_personality
+				set_ruler_flag = gs_ruler_anastasya
+				set_ai_personality ={
+					personality = ai_balanced
+					locked = yes
+				}
+				if = {
+					limit = {
+						ai = yes
+						NOT = { gs_is_gs_nation_ai_set = yes }
+						NOT = { sr_is_gs_nation_ai_set = yes }
+					}
+					set_country_flag = gs_ruler_anastasya_ai_set
+				}
+			}
+			custom_tooltip = desc_god_of_anastasya_personality
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				gs_is_gs_nation = yes
+			}
+			modifier = {
+				factor = 0
+				gs_is_gs_nation_ai_set = yes
+				sr_is_gs_nation_ai_set = yes
+				NOT = { has_country_flag = gs_ruler_anastasya_ai_set }
+			}
+		}
+	}
 	gs_set_ruler_ailixiya = {
 		color = { 255 204 251 }
 		major = no
@@ -1189,6 +1250,63 @@ country_decisions = {
 			factor = 0
 		}
 	}
+	gs_country_SNEZHNAYA = {
+		color = { 128 255 255 }
+		major = no
+		potential = {
+			gs_happy_mod_trigger = yes
+			has_ruler_flag = gs_ruler_anastasya
+			OR = {
+				NOT = { has_country_flag = gs_set_country_name_SNEZHNAYA }
+				NOT = { has_country_flag = gs_set_country_color_SNEZHNAYA }
+				NOT = { has_country_flag = gs_set_country_idea_SNEZHNAYA }
+			}
+			is_lesser_in_union = no
+		}
+		allow = { always = yes }
+		effect = {
+			set_country_flag = gs_set_country_name_SNEZHNAYA
+			set_country_flag = gs_set_country_color_SNEZHNAYA
+			if = {
+				limit = { is_revolution_target = yes }
+				override_country_name = REV_THE_SNEZHNAYA
+			}
+			else = { override_country_name = THE_SNEZHNAYA }
+			change_country_color = { color = { 128 255 255 } }
+			if = {
+				limit = { NOT = { has_country_flag = gs_set_country_idea_SNEZHNAYA } }
+				set_country_flag = gs_set_country_idea_SNEZHNAYA
+				country_event = { id = ideagroups.1 }
+			}
+			add_stability = -1
+			if = {
+				limit = { NOT = { has_country_flag = gs_country_SNEZHNAYA_first } }
+				if = {
+					limit = { ai = yes }
+					set_estate_privilege = estate_genshin_base
+					change_estate_land_share = {
+						estate = estate_genshin
+						share = 30
+					}
+					add_idea_group = gs_element_adm_ideas
+					add_idea_group = gs_element_dip_ideas
+					add_idea_group = gs_element_mil_ideas
+					add_adm_power = -150
+					add_dip_power = -150
+					add_mil_power = -150
+					add_treasury = -300
+				}
+			}
+			set_country_flag = gs_country_SNEZHNAYA_first
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = { has_country_modifier = gs_estate_open }
+			}
+		}
+	}
 	# b`YRÀY˝VT
 	gs_country_name_Rever = {
 		color = { 147 147 147 }
@@ -1205,6 +1323,7 @@ country_decisions = {
 				has_country_flag = gs_set_country_name_Remuria
 				has_country_flag = gs_set_country_name_YONGSHILETU
 				has_country_flag = gs_set_country_name_LANGGAN
+				has_country_flag = gs_set_country_name_SNEZHNAYA
 			}
 		}
 		allow = {
@@ -1221,6 +1340,7 @@ country_decisions = {
 			clr_country_flag = gs_set_country_name_Remuria
 			clr_country_flag = gs_set_country_name_YONGSHILETU
 			clr_country_flag = gs_set_country_name_LANGGAN
+			clr_country_flag = gs_set_country_name_SNEZHNAYA
 		}
 		ai_will_do = {
 			factor = 0
@@ -1241,6 +1361,7 @@ country_decisions = {
 				has_country_flag = gs_set_country_color_NodKrai
 				has_country_flag = gs_set_country_color_YONGSHILETU
 				has_country_flag = gs_set_country_color_LANGGAN
+				has_country_flag = gs_set_country_color_SNEZHNAYA
 			}
 		}
 		allow = {
@@ -1256,6 +1377,7 @@ country_decisions = {
 			clr_country_flag = gs_set_country_color_NATLAN
 			clr_country_flag = gs_set_country_color_YONGSHILETU
 			clr_country_flag = gs_set_country_color_LANGGAN
+			clr_country_flag = gs_set_country_color_SNEZHNAYA
 		}
 		ai_will_do = {
 			factor = 0
@@ -1276,6 +1398,7 @@ country_decisions = {
 				has_country_flag = gs_set_country_idea_NodKrai
 				has_country_flag = gs_set_country_idea_YONGSHILETU
 				has_country_flag = gs_set_country_idea_LANGGAN
+				has_country_flag = gs_set_country_idea_SNEZHNAYA
 			}
 		}
 		allow = {
@@ -1290,6 +1413,7 @@ country_decisions = {
 			clr_country_flag = gs_set_country_idea_NATLAN
 			clr_country_flag = gs_set_country_idea_YONGSHILETU
 			clr_country_flag = gs_set_country_idea_LANGGAN
+			clr_country_flag = gs_set_country_idea_SNEZHNAYA
 			country_event = { id = ideagroups.1 }
 		}
 		ai_will_do = {
