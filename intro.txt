@@ -1,0 +1,117 @@
+[h1]本mod包含以下内容：[/h1]
+[olist]
+    [*]截止《原神》7.3版本出现的地区，以及《崩坏3》、《未定事件簿》、《崩坏：星穹铁道》、《绝区零》的彩蛋，共计253个奇观。一些奇观升级会有风味事件和独特的效果。
+    [*]截止《原神》7.3版本所有的原神角色，以及部分NPC和彩蛋，共计149个角色，可以通过升级奇观等方式获得。获得原神角色后可以启用「神之眼」持有者阶层。给予对应的阶层特权，可以令原神角色成为将领、顾问和配偶。
+    [*]行政、外交、军事三个元素理念组和政策。通过给予「神之眼」持有者阶层对应的特权启用。
+    [*]无限制模式，可以无条件制造奇观；无修正模式，避免过高的奇观强度影响游戏体验。
+    [*]一些娱乐决议，例如使神明成为统治者、更改国家名称和颜色为原神国家等。
+    [*]可以在设置事件里取消原神奇观限制、开启娱乐模式和彩蛋模式，允许AI使用某些决议，为AI和玩家分别设置无限制模式或无修正模式等。
+[/olist]
+
+交流群：959166763
+欢迎来群里反馈意见和建议，更欢迎大家来玩，平时没事了可以吹水聊天，p社游戏、米游以及泛二次元相关话题都可以。
+
+[hr][/hr]
+12月20日
+v7.2.0
+[olist]
+    [*]更新了30+至冬奇观和新角色。
+    [*]更新了至冬国家和理念。
+    [*]修复了部分bug，调整了部分奇观。
+[/olist]
+
+7月1日
+v7.1.1
+[olist]
+    [*]新增了枫丹水道。
+    [*]重新在mod文件夹中放置了奇观列表和角色列表的Excel。
+    [*]修复了部分bug和奇观效果。
+[/olist]
+
+6月18日
+v7.1.0
+[olist]
+    [*]新增了可以给玩家和AI分别设置的无修正模式，以避免过高的奇观强度影响游戏体验。（同时这也是未来的强度分级机制的打底）
+    [*]更新了顾问的文案。
+    [*]修复了部分bug和奇观效果。
+[/olist]
+
+6月17日
+v7.0.0
+[olist]
+    [*]更新了空月之歌以来的24个奇观和14个角色。
+    [*]更新了新的可成立原神国家挪德卡莱。
+    [*]添加了彩蛋国家琅玕。
+    [*]旅行者现在会在开局获取了，同时赠送648杜卡特的启动资金。
+    [*]修复了部分bug和奇观效果。
+[/olist]
+
+更多更新日志见改动说明
+
+未来更新计划
+[list]
+    [*]亚国家系统和特殊附庸。
+    [*]奇观强度分级。
+    [*]派蒙受教育。
+    [*]添加活动风味事件。
+    [*]拓展旧日之海、重做渊下宫、雷德米勒海盗等奇观更新……
+    [*]……
+[/list]
+
+[hr][/hr]
+[h1]submod[/h1]
+[list]
+    [*][url=https://steamcommunity.com/workshop/filedetails/?id=3220852007]可移动补丁[/url]（推荐配合修改了地图的mod使用）
+    [*][url=https://steamcommunity.com/workshop/filedetails/?id=3375447454]安本纳尔补丁[/url]（适配安本纳尔mp）
+[/list]
+[h1]作者的其他相关mod[/h1]
+[list]
+    [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3561303410]崩坏星穹铁道奇观[/url]
+    [*][url=https://steamcommunity.com/workshop/filedetails/?id=3267489654]原神特殊兵种[/url]
+    [*][url=https://steamcommunity.com/workshop/filedetails/?id=3405231258]原神音乐 Genshin Music[/url]
+    [*][url=https://steamcommunity.com/workshop/filedetails/?id=3405219025]原神加载图 Genshin Loading Screens[/url]
+    [*][url=https://steamcommunity.com/workshop/filedetails/?id=3398691187]原神字体[/url]
+    [*]原神地图字体（[url=https://steamcommunity.com/workshop/filedetails/?id=3398691823]黑[/url]）（[url=https://steamcommunity.com/workshop/filedetails/?id=3398692120]白[/url]）
+    [*][url=https://steamcommunity.com/workshop/filedetails/?id=3438314279]爱莉希雅宗教[/url]
+    [*][url=https://steamcommunity.com/workshop/filedetails/?id=3376335103]生活重心：密谋[/url]（搭配使用可以让原神配偶成为统治者）
+    [*][url=https://steamcommunity.com/workshop/filedetails/?id=3475507130]理念组记忆 Memorize Idea Group[/url]（彻底解决理念槽不够的问题！）
+    [*][url=https://steamcommunity.com/workshop/filedetails/?id=3483671512]【崩坏：星穹铁道】命途理念组[/url]
+    [*][url=https://steamcommunity.com/workshop/filedetails/?id=3325095648]胡桃互助协会[/url]
+    [*][url=https://steamcommunity.com/workshop/filedetails/?id=3766443194]胡桃事件框[/url]
+    [*][url=https://steamcommunity.com/workshop/filedetails/?id=3766486694]芙芙事件框[/url]
+    [*][url=https://steamcommunity.com/workshop/filedetails/?id=3467856635]ai军事质量加强[/url]
+[/list]
+[h1]作者的EU5原神mod[/h1]
+[list]
+    [*][url=https://steamcommunity.com/workshop/filedetails/?id=3622918102]【原神】探索提瓦特[/url]
+    [*][url=https://steamcommunity.com/workshop/filedetails/?id=3605390540]原神加载图 Genshin Loading Screens[/url]
+    [*][url=https://steamcommunity.com/workshop/filedetails/?id=3599966786]原神字体-汉仪文黑[/url]
+[/list]
+
+[h1]推荐使用[/h1]
+[list]
+    [*][url=https://steamcommunity.com/workshop/filedetails/?id=2471388429]Larger Monuments Interface[/url]
+    [*][url=https://steamcommunity.com/workshop/filedetails/?id=3343209149]!超大的国家修正界面[/url]
+[/list]
+
+[hr][/hr]
+[h1]友情链接[/h1]
+[b]其他米游相关mod[/b]
+[list]
+    [*][url=https://steamcommunity.com/workshop/filedetails/?id=2992194316]原神宗教及事件 Genshin Religion[/url]
+    [*][url=https://steamcommunity.com/workshop/filedetails/?id=3750704091]0原神星穹铁道宗教[/url]
+    [*][url=https://steamcommunity.com/workshop/filedetails/?id=3311391518]外挂版爱莉希雅第三奥德赛sub[/url]
+[/list]
+[b]其他辅助型泛二次元mod[/b]
+[spoiler]（[strike]实则为轮椅大合集[/strike]）[/spoiler]
+[list]
+    [*][url=https://steamcommunity.com/workshop/filedetails/?id=2289238838]Anime Universalis[/url]
+    [*][url=https://steamcommunity.com/workshop/filedetails/?id=3340627985]国家娘美化（支持铁人）[/url]
+    [*][url=https://steamcommunity.com/workshop/filedetails/?id=2494666673]女仆之国[/url]
+    [*][url=https://steamcommunity.com/workshop/filedetails/?id=3169776621]WarShipGirl Cirno![/url]（被Steam审核毙了，有一个可用的搬运[url=https://steamcommunity.com/workshop/filedetails/?id=3305832288]WarshipGirl Cirno2[/url]）
+    [*][url=https://steamcommunity.com/workshop/filedetails/?id=3232659721]魅魔与堕落（先行测试）[/url]
+    [*][url=https://steamcommunity.com/workshop/filedetails/?id=3266358729]尘白禁区mod[/url]
+    [*][url=https://steamcommunity.com/workshop/filedetails/?id=3431900911]Mygo理念组(大帮多利时代)[/url]
+[/list]
+各位老板走过路过赏个饭钱谢谢喵~
+[img]https://images.steamusercontent.com/ugc/16515793600019388351/B89E57E37018FDFB39E5A15303874971ACE70D22/[/img]
