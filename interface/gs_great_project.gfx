@@ -1039,4 +1039,12 @@ spriteTypes = {
 		name = "GFX_great_project_beiluowodigang"
 		texturefile = "gfx//interface//great_projects//beiluowodigang.dds"
 	}
+	spriteType = {#壁炉之家
+		name = "GFX_great_project_biluzhijia"
+		texturefile = "gfx//interface//great_projects//biluzhijia.dds"
+	}
+	spriteType = {#鳞石空窟
+		name = "GFX_great_project_linshikongku"
+		texturefile = "gfx//interface//great_projects//linshikongku.dds"
+	}
 }

@@ -963,7 +963,7 @@ yujing = {	#玉京台
 }
 
 thegoldenhouse = {	#黄金屋
-	start = 692 #怀庆
+	start = 688 #开封
 	date = -1426.01.01
 	time = {
 		months = 0

@@ -134,7 +134,18 @@ masike = {	#马斯克礁
 				native_assimilation = 0.5
 			}
 		}
-		on_upgraded = { }
+		on_upgraded = {
+			owner = {
+				if = {
+					limit = { NOT = { has_country_modifier = gs_leader_ailuoyi } }
+					add_country_modifier = {
+						name = gs_leader_ailuoyi
+						duration = -1
+					}
+					custom_tooltip = desc_gs_leader_ailuoyi
+				}
+			}
+		}
 	}
 	tier_3 = {
 		upgrade_time = {
