@@ -13,7 +13,7 @@ ningluzhen = {	# 凝露镇
 	build_cost = 0
 	can_be_moved = no
 	move_days_per_unit_distance = 10
-	starting_tier = 0
+	starting_tier = 1
 	type = monument
 	build_trigger = {
 		if = {
@@ -171,7 +171,7 @@ xunliezhemuwu = {	# 巡猎者木屋
 	build_cost = 0
 	can_be_moved = no
 	move_days_per_unit_distance = 10
-	starting_tier = 0
+	starting_tier = 1
 	type = monument
 	build_trigger = {
 		if = {
@@ -181,11 +181,11 @@ xunliezhemuwu = {	# 巡猎者木屋
 			always = yes
 		}
 		else = {
-			culture_group = east_slavic
 			OR = {
 				has_owner_culture = yes
 				has_owner_accepted_culture = yes
 			}
+			province_has_center_of_trade_of_level = 1
 		}
 	}
 	on_built = {
@@ -202,11 +202,11 @@ xunliezhemuwu = {	# 巡猎者木屋
 			always = yes
 		}
 		else = {
-			culture_group = east_slavic
 			OR = {
 				has_owner_culture = yes
 				has_owner_accepted_culture = yes
 			}
+			province_has_center_of_trade_of_level = 1
 		}
 	}
 	can_upgrade_trigger = {
@@ -217,11 +217,11 @@ xunliezhemuwu = {	# 巡猎者木屋
 			always = yes
 		}
 		else = {
-			culture_group = east_slavic
 			OR = {
 				has_owner_culture = yes
 				has_owner_accepted_culture = yes
 			}
+			province_has_center_of_trade_of_level = 1
 		}
 	}
 	keep_trigger = { }
@@ -319,7 +319,19 @@ xunliezhemuwu = {	# 巡猎者木屋
 				army_tradition = 0.75
 			}
 		}
-		on_upgraded = { }
+		on_upgraded = {
+			center_of_trade = 3
+			owner = {
+				if = {
+					limit = { NOT = { has_country_modifier = gs_leader_aluoxia } }
+					add_country_modifier = {
+						name = gs_leader_aluoxia
+						duration = -1
+					}
+					custom_tooltip = desc_gs_leader_aluoxia
+				}
+			}
+		}
 	}
 }
 
@@ -332,7 +344,7 @@ shuguangchezhan = {	# 曙光车站
 	build_cost = 0
 	can_be_moved = no
 	move_days_per_unit_distance = 10
-	starting_tier = 0
+	starting_tier = 1
 	type = monument
 	build_trigger = {
 		if = {
@@ -342,11 +354,7 @@ shuguangchezhan = {	# 曙光车站
 			always = yes
 		}
 		else = {
-			culture_group = east_slavic
-			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
-			}
+			always = yes
 		}
 	}
 	on_built = {
@@ -363,11 +371,7 @@ shuguangchezhan = {	# 曙光车站
 			always = yes
 		}
 		else = {
-			culture_group = east_slavic
-			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
-			}
+			always = yes
 		}
 	}
 	can_upgrade_trigger = {
@@ -378,11 +382,7 @@ shuguangchezhan = {	# 曙光车站
 			always = yes
 		}
 		else = {
-			culture_group = east_slavic
-			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
-			}
+			always = yes
 		}
 	}
 	keep_trigger = { }
@@ -496,7 +496,7 @@ gushoubingyuan = {	# 古兽冰原
 	build_cost = 0
 	can_be_moved = no
 	move_days_per_unit_distance = 10
-	starting_tier = 1
+	starting_tier = 0
 	type = monument
 	build_trigger = {
 		if = {
@@ -506,7 +506,7 @@ gushoubingyuan = {	# 古兽冰原
 			always = yes
 		}
 		else = {
-			culture_group = finno_ugric
+			culture = siberian
 			OR = {
 				has_owner_culture = yes
 				has_owner_accepted_culture = yes
@@ -527,7 +527,7 @@ gushoubingyuan = {	# 古兽冰原
 			always = yes
 		}
 		else = {
-			culture_group = finno_ugric
+			culture = siberian
 			OR = {
 				has_owner_culture = yes
 				has_owner_accepted_culture = yes
@@ -542,7 +542,7 @@ gushoubingyuan = {	# 古兽冰原
 			always = yes
 		}
 		else = {
-			culture_group = finno_ugric
+			culture = siberian
 			OR = {
 				has_owner_culture = yes
 				has_owner_accepted_culture = yes
@@ -805,7 +805,50 @@ haixiezhen = {	# 海屑镇
 				sailors_recovery_speed = 0.3
 			}
 		}
-		on_upgraded = { }
+		on_upgraded = {
+			if = {
+				limit = {
+					NOT = {
+						AND = {
+							trade_goods = fish
+							has_global_flag = gs_haixiezhen_changed_price
+						}
+					}
+				}
+				if = {
+					limit = {
+						NOT = {
+							trade_goods = fish
+						}
+					}
+					change_trade_goods = fish
+				}
+				if = {
+					limit = {
+						NOT = {
+							has_global_flag = gs_haixiezhen_changed_price
+						}
+					}
+					change_price = {
+						trade_goods = fish
+						key = haixiezhen
+						value = 1
+						duration = -1
+					}
+					set_global_flag = gs_haixiezhen_changed_price
+				}
+			}
+			owner = {
+				if = {
+					limit = { NOT = { has_country_modifier = gs_leader_gongzi } }
+					add_country_modifier = {
+						name = gs_leader_gongzi
+						duration = -1
+					}
+					custom_tooltip = desc_gs_leader_gongzi
+				}
+			}
+		}
 	}
 }
 
@@ -818,7 +861,7 @@ aoguluofuzhen = {	# 奥古洛夫镇
 	build_cost = 0
 	can_be_moved = no
 	move_days_per_unit_distance = 10
-	starting_tier = 1
+	starting_tier = 0
 	type = monument
 	build_trigger = {
 		if = {
@@ -828,11 +871,7 @@ aoguluofuzhen = {	# 奥古洛夫镇
 			always = yes
 		}
 		else = {
-			culture_group = tartar
-			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
-			}
+			always = yes
 		}
 	}
 	on_built = {
@@ -849,11 +888,7 @@ aoguluofuzhen = {	# 奥古洛夫镇
 			always = yes
 		}
 		else = {
-			culture_group = tartar
-			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
-			}
+			always = yes
 		}
 	}
 	can_upgrade_trigger = {
@@ -864,11 +899,7 @@ aoguluofuzhen = {	# 奥古洛夫镇
 			always = yes
 		}
 		else = {
-			culture_group = tartar
-			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
-			}
+			always = yes
 		}
 	}
 	keep_trigger = { }
@@ -976,7 +1007,7 @@ shengqishuzhao = {	# 生栖树沼
 	build_cost = 0
 	can_be_moved = no
 	move_days_per_unit_distance = 10
-	starting_tier = 1
+	starting_tier = 0
 	type = monument
 	build_trigger = {
 		if = {
@@ -986,11 +1017,7 @@ shengqishuzhao = {	# 生栖树沼
 			always = yes
 		}
 		else = {
-			culture_group = tartar
-			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
-			}
+			always = yes
 		}
 	}
 	on_built = {
@@ -1007,11 +1034,7 @@ shengqishuzhao = {	# 生栖树沼
 			always = yes
 		}
 		else = {
-			culture_group = tartar
-			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
-			}
+			always = yes
 		}
 	}
 	can_upgrade_trigger = {
@@ -1022,11 +1045,7 @@ shengqishuzhao = {	# 生栖树沼
 			always = yes
 		}
 		else = {
-			culture_group = tartar
-			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
-			}
+			always = yes
 		}
 	}
 	keep_trigger = { }
@@ -1148,11 +1167,7 @@ liechezongzhan = {	# 列车总站
 			always = yes
 		}
 		else = {
-			culture_group = east_slavic
-			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
-			}
+			always = yes
 		}
 	}
 	on_built = {
@@ -1169,11 +1184,7 @@ liechezongzhan = {	# 列车总站
 			always = yes
 		}
 		else = {
-			culture_group = east_slavic
-			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
-			}
+			always = yes
 		}
 	}
 	can_upgrade_trigger = {
@@ -1184,11 +1195,7 @@ liechezongzhan = {	# 列车总站
 			always = yes
 		}
 		else = {
-			culture_group = east_slavic
-			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
-			}
+			always = yes
 		}
 	}
 	keep_trigger = { }
@@ -1313,10 +1320,18 @@ zhidonggong = {	# 至冬宫
 			always = yes
 		}
 		else = {
-			culture_group = east_slavic
 			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
+				AND = {
+					culture_group = east_slavic
+					OR = {
+						has_owner_culture = yes
+						has_owner_accepted_culture = yes
+					}
+				}
+				AND = {
+					religion = orthodox
+					has_owner_religion = yes
+				}
 			}
 		}
 	}
@@ -1334,10 +1349,18 @@ zhidonggong = {	# 至冬宫
 			always = yes
 		}
 		else = {
-			culture_group = east_slavic
 			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
+				AND = {
+					culture_group = east_slavic
+					OR = {
+						has_owner_culture = yes
+						has_owner_accepted_culture = yes
+					}
+				}
+				AND = {
+					religion = orthodox
+					has_owner_religion = yes
+				}
 			}
 		}
 	}
@@ -1349,10 +1372,18 @@ zhidonggong = {	# 至冬宫
 			always = yes
 		}
 		else = {
-			culture_group = east_slavic
 			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
+				AND = {
+					culture_group = east_slavic
+					OR = {
+						has_owner_culture = yes
+						has_owner_accepted_culture = yes
+					}
+				}
+				AND = {
+					religion = orthodox
+					has_owner_religion = yes
+				}
 			}
 		}
 	}
@@ -1423,7 +1454,18 @@ zhidonggong = {	# 至冬宫
 				stability_cost_modifier = -0.2
 			}
 		}
-		on_upgraded = { }
+		on_upgraded = {
+			owner = {
+				if = {
+					limit = { NOT = { has_country_modifier = gs_leader_danika } }
+					add_country_modifier = {
+						name = gs_leader_danika
+						duration = -1
+					}
+					custom_tooltip = desc_gs_leader_danika
+				}
+			}
+		}
 	}
 	tier_3 = {
 		upgrade_time = {
@@ -1453,7 +1495,18 @@ zhidonggong = {	# 至冬宫
 				monarch_admin_power = 1
 			}
 		}
-		on_upgraded = { }
+		on_upgraded = {
+			owner = {
+				if = {
+					limit = { NOT = { has_country_modifier = gs_leader_anastasya } }
+					add_country_modifier = {
+						name = gs_leader_anastasya
+						duration = -1
+					}
+					custom_tooltip = desc_gs_leader_anastasya
+				}
+			}
+		}
 	}
 }
 
@@ -1466,7 +1519,7 @@ gelubofu = {	# 格鲁波夫
 	build_cost = 0
 	can_be_moved = no
 	move_days_per_unit_distance = 10
-	starting_tier = 3
+	starting_tier = 2
 	type = monument
 	build_trigger = {
 		if = {
@@ -1476,10 +1529,18 @@ gelubofu = {	# 格鲁波夫
 			always = yes
 		}
 		else = {
-			culture_group = east_slavic
 			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
+				AND = {
+					culture_group = east_slavic
+					OR = {
+						has_owner_culture = yes
+						has_owner_accepted_culture = yes
+					}
+				}
+				AND = {
+					religion = orthodox
+					has_owner_religion = yes
+				}
 			}
 		}
 	}
@@ -1497,10 +1558,18 @@ gelubofu = {	# 格鲁波夫
 			always = yes
 		}
 		else = {
-			culture_group = east_slavic
 			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
+				AND = {
+					culture_group = east_slavic
+					OR = {
+						has_owner_culture = yes
+						has_owner_accepted_culture = yes
+					}
+				}
+				AND = {
+					religion = orthodox
+					has_owner_religion = yes
+				}
 			}
 		}
 	}
@@ -1512,10 +1581,18 @@ gelubofu = {	# 格鲁波夫
 			always = yes
 		}
 		else = {
-			culture_group = east_slavic
 			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
+				AND = {
+					culture_group = east_slavic
+					OR = {
+						has_owner_culture = yes
+						has_owner_accepted_culture = yes
+					}
+				}
+				AND = {
+					religion = orthodox
+					has_owner_religion = yes
+				}
 			}
 		}
 	}
@@ -1590,7 +1667,18 @@ gelubofu = {	# 格鲁波夫
 				monthly_favor_modifier = 0.2
 			}
 		}
-		on_upgraded = { }
+		on_upgraded = {
+			owner = {
+				if = {
+					limit = { NOT = { has_country_modifier = gs_leader_walieli } }
+					add_country_modifier = {
+						name = gs_leader_walieli
+						duration = -1
+					}
+					custom_tooltip = desc_gs_leader_walieli
+				}
+			}
+		}
 	}
 	tier_3 = {
 		upgrade_time = {
@@ -1635,7 +1723,7 @@ dongqijunzongbu = {	# 「冬契军」总部
 	build_cost = 0
 	can_be_moved = no
 	move_days_per_unit_distance = 10
-	starting_tier = 3
+	starting_tier = 2
 	type = monument
 	build_trigger = {
 		if = {
@@ -1645,10 +1733,18 @@ dongqijunzongbu = {	# 「冬契军」总部
 			always = yes
 		}
 		else = {
-			culture_group = east_slavic
 			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
+				AND = {
+					culture_group = east_slavic
+					OR = {
+						has_owner_culture = yes
+						has_owner_accepted_culture = yes
+					}
+				}
+				AND = {
+					religion = orthodox
+					has_owner_religion = yes
+				}
 			}
 		}
 	}
@@ -1666,10 +1762,18 @@ dongqijunzongbu = {	# 「冬契军」总部
 			always = yes
 		}
 		else = {
-			culture_group = east_slavic
 			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
+				AND = {
+					culture_group = east_slavic
+					OR = {
+						has_owner_culture = yes
+						has_owner_accepted_culture = yes
+					}
+				}
+				AND = {
+					religion = orthodox
+					has_owner_religion = yes
+				}
 			}
 		}
 	}
@@ -1681,10 +1785,18 @@ dongqijunzongbu = {	# 「冬契军」总部
 			always = yes
 		}
 		else = {
-			culture_group = east_slavic
 			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
+				AND = {
+					culture_group = east_slavic
+					OR = {
+						has_owner_culture = yes
+						has_owner_accepted_culture = yes
+					}
+				}
+				AND = {
+					religion = orthodox
+					has_owner_religion = yes
+				}
 			}
 		}
 	}
@@ -1788,7 +1900,18 @@ dongqijunzongbu = {	# 「冬契军」总部
 				monarch_military_power = 1
 			}
 		}
-		on_upgraded = { }
+		on_upgraded = {
+			owner = {
+				if = {
+					limit = { NOT = { has_country_modifier = gs_leader_weisina } }
+					add_country_modifier = {
+						name = gs_leader_weisina
+						duration = -1
+					}
+					custom_tooltip = desc_gs_leader_weisina
+				}
+			}
+		}
 	}
 }
 
@@ -1801,7 +1924,7 @@ keluoliefucijijuyuan = {	# 科洛列夫茨基剧院
 	build_cost = 0
 	can_be_moved = no
 	move_days_per_unit_distance = 10
-	starting_tier = 2
+	starting_tier = 1
 	type = monument
 	build_trigger = {
 		if = {
@@ -1811,10 +1934,18 @@ keluoliefucijijuyuan = {	# 科洛列夫茨基剧院
 			always = yes
 		}
 		else = {
-			culture_group = east_slavic
 			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
+				AND = {
+					culture_group = east_slavic
+					OR = {
+						has_owner_culture = yes
+						has_owner_accepted_culture = yes
+					}
+				}
+				AND = {
+					religion = orthodox
+					has_owner_religion = yes
+				}
 			}
 		}
 	}
@@ -1832,10 +1963,18 @@ keluoliefucijijuyuan = {	# 科洛列夫茨基剧院
 			always = yes
 		}
 		else = {
-			culture_group = east_slavic
 			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
+				AND = {
+					culture_group = east_slavic
+					OR = {
+						has_owner_culture = yes
+						has_owner_accepted_culture = yes
+					}
+				}
+				AND = {
+					religion = orthodox
+					has_owner_religion = yes
+				}
 			}
 		}
 	}
@@ -1847,10 +1986,18 @@ keluoliefucijijuyuan = {	# 科洛列夫茨基剧院
 			always = yes
 		}
 		else = {
-			culture_group = east_slavic
 			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
+				AND = {
+					culture_group = east_slavic
+					OR = {
+						has_owner_culture = yes
+						has_owner_accepted_culture = yes
+					}
+				}
+				AND = {
+					religion = orthodox
+					has_owner_religion = yes
+				}
 			}
 		}
 	}
@@ -1970,7 +2117,7 @@ keshinikezhiju = {	# 克什尼克之炬
 	build_cost = 0
 	can_be_moved = no
 	move_days_per_unit_distance = 10
-	starting_tier = 3
+	starting_tier = 0
 	type = monument
 	build_trigger = {
 		if = {
@@ -1980,11 +2127,7 @@ keshinikezhiju = {	# 克什尼克之炬
 			always = yes
 		}
 		else = {
-			culture_group = east_slavic
-			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
-			}
+			always = yes
 		}
 	}
 	on_built = {
@@ -2001,11 +2144,7 @@ keshinikezhiju = {	# 克什尼克之炬
 			always = yes
 		}
 		else = {
-			culture_group = east_slavic
-			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
-			}
+			always = yes
 		}
 	}
 	can_upgrade_trigger = {
@@ -2016,11 +2155,7 @@ keshinikezhiju = {	# 克什尼克之炬
 			always = yes
 		}
 		else = {
-			culture_group = east_slavic
-			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
-			}
+			always = yes
 		}
 	}
 	keep_trigger = { }
@@ -2124,7 +2259,18 @@ keshinikezhiju = {	# 克什尼克之炬
 				global_unrest = -3
 			}
 		}
-		on_upgraded = { }
+		on_upgraded = {
+			owner = {
+				if = {
+					limit = { NOT = { has_country_modifier = gs_leader_mitiya } }
+					add_country_modifier = {
+						name = gs_leader_mitiya
+						duration = -1
+					}
+					custom_tooltip = desc_gs_leader_mitiya
+				}
+			}
+		}
 	}
 }
 
@@ -2147,11 +2293,8 @@ beidaodeshengsuo = {	# 悲悼的圣所
 			always = yes
 		}
 		else = {
-			culture_group = east_slavic
-			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
-			}
+			religion = orthodox
+			has_owner_religion = yes
 		}
 	}
 	on_built = {
@@ -2168,11 +2311,8 @@ beidaodeshengsuo = {	# 悲悼的圣所
 			always = yes
 		}
 		else = {
-			culture_group = east_slavic
-			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
-			}
+			religion = orthodox
+			has_owner_religion = yes
 		}
 	}
 	can_upgrade_trigger = {
@@ -2183,11 +2323,8 @@ beidaodeshengsuo = {	# 悲悼的圣所
 			always = yes
 		}
 		else = {
-			culture_group = east_slavic
-			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
-			}
+			religion = orthodox
+			has_owner_religion = yes
 		}
 	}
 	keep_trigger = { }
@@ -2279,7 +2416,18 @@ beidaodeshengsuo = {	# 悲悼的圣所
 				prestige = 0.3
 			}
 		}
-		on_upgraded = { }
+		on_upgraded = {
+			owner = {
+				if = {
+					limit = { NOT = { has_country_modifier = gs_leader_aodaita } }
+					add_country_modifier = {
+						name = gs_leader_aodaita
+						duration = -1
+					}
+					custom_tooltip = desc_gs_leader_aodaita
+				}
+			}
+		}
 	}
 }
 
@@ -2292,7 +2440,7 @@ baimiangong = {	# 白冕宫
 	build_cost = 0
 	can_be_moved = no
 	move_days_per_unit_distance = 10
-	starting_tier = 3
+	starting_tier = 0
 	type = monument
 	build_trigger = {
 		if = {
@@ -2302,10 +2450,18 @@ baimiangong = {	# 白冕宫
 			always = yes
 		}
 		else = {
-			culture_group = scandinavian
 			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
+				AND = {
+					culture_group = east_slavic
+					OR = {
+						has_owner_culture = yes
+						has_owner_accepted_culture = yes
+					}
+				}
+				AND = {
+					religion = orthodox
+					has_owner_religion = yes
+				}
 			}
 		}
 	}
@@ -2323,10 +2479,18 @@ baimiangong = {	# 白冕宫
 			always = yes
 		}
 		else = {
-			culture_group = scandinavian
 			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
+				AND = {
+					culture_group = east_slavic
+					OR = {
+						has_owner_culture = yes
+						has_owner_accepted_culture = yes
+					}
+				}
+				AND = {
+					religion = orthodox
+					has_owner_religion = yes
+				}
 			}
 		}
 	}
@@ -2338,10 +2502,18 @@ baimiangong = {	# 白冕宫
 			always = yes
 		}
 		else = {
-			culture_group = scandinavian
 			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
+				AND = {
+					culture_group = east_slavic
+					OR = {
+						has_owner_culture = yes
+						has_owner_accepted_culture = yes
+					}
+				}
+				AND = {
+					religion = orthodox
+					has_owner_religion = yes
+				}
 			}
 		}
 	}
@@ -2459,7 +2631,7 @@ shahuangbaihua = {	# 沙皇白桦
 	build_cost = 0
 	can_be_moved = no
 	move_days_per_unit_distance = 10
-	starting_tier = 2
+	starting_tier = 0
 	type = monument
 	build_trigger = {
 		if = {
@@ -2469,10 +2641,18 @@ shahuangbaihua = {	# 沙皇白桦
 			always = yes
 		}
 		else = {
-			culture_group = scandinavian
 			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
+				AND = {
+					culture_group = east_slavic
+					OR = {
+						has_owner_culture = yes
+						has_owner_accepted_culture = yes
+					}
+				}
+				AND = {
+					religion = orthodox
+					has_owner_religion = yes
+				}
 			}
 		}
 	}
@@ -2490,10 +2670,18 @@ shahuangbaihua = {	# 沙皇白桦
 			always = yes
 		}
 		else = {
-			culture_group = scandinavian
 			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
+				AND = {
+					culture_group = east_slavic
+					OR = {
+						has_owner_culture = yes
+						has_owner_accepted_culture = yes
+					}
+				}
+				AND = {
+					religion = orthodox
+					has_owner_religion = yes
+				}
 			}
 		}
 	}
@@ -2505,10 +2693,18 @@ shahuangbaihua = {	# 沙皇白桦
 			always = yes
 		}
 		else = {
-			culture_group = scandinavian
 			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
+				AND = {
+					culture_group = east_slavic
+					OR = {
+						has_owner_culture = yes
+						has_owner_accepted_culture = yes
+					}
+				}
+				AND = {
+					religion = orthodox
+					has_owner_religion = yes
+				}
 			}
 		}
 	}
@@ -2938,7 +3134,16 @@ caibingzhen = {	# 彩冰镇
 				global_trade_goods_size_modifier = 0.15
 			}
 		}
-		on_upgraded = { }
+		on_upgraded = {
+			if = {
+				limit = {
+					NOT = {
+						trade_goods = gems
+					}
+				}
+				change_trade_goods = gems
+			}
+		}
 	}
 }
 
@@ -3118,7 +3323,7 @@ xigedongku = {	# 汐歌洞窟
 	build_cost = 0
 	can_be_moved = no
 	move_days_per_unit_distance = 10
-	starting_tier = 1
+	starting_tier = 0
 	type = monument
 	build_trigger = {
 		if = {
@@ -3128,7 +3333,7 @@ xigedongku = {	# 汐歌洞窟
 			always = yes
 		}
 		else = {
-			culture_group = finno_ugric
+			culture = uralic
 			OR = {
 				has_owner_culture = yes
 				has_owner_accepted_culture = yes
@@ -3149,7 +3354,7 @@ xigedongku = {	# 汐歌洞窟
 			always = yes
 		}
 		else = {
-			culture_group = finno_ugric
+			culture = uralic
 			OR = {
 				has_owner_culture = yes
 				has_owner_accepted_culture = yes
@@ -3164,7 +3369,7 @@ xigedongku = {	# 汐歌洞窟
 			always = yes
 		}
 		else = {
-			culture_group = finno_ugric
+			culture = uralic
 			OR = {
 				has_owner_culture = yes
 				has_owner_accepted_culture = yes
@@ -3269,7 +3474,18 @@ xigedongku = {	# 汐歌洞窟
 				war_exhaustion = -0.03
 			}
 		}
-		on_upgraded = { }
+		on_upgraded = {
+			owner = {
+				if = {
+					limit = { NOT = { has_country_modifier = gs_leader_woyanisha } }
+					add_country_modifier = {
+						name = gs_leader_woyanisha
+						duration = -1
+					}
+					custom_tooltip = desc_gs_leader_woyanisha
+				}
+			}
+		}
 	}
 }
 
@@ -3282,7 +3498,7 @@ xuehuachezhan = {	# 雪桦车站
 	build_cost = 0
 	can_be_moved = no
 	move_days_per_unit_distance = 10
-	starting_tier = 0
+	starting_tier = 1
 	type = monument
 	build_trigger = {
 		if = {
@@ -3292,11 +3508,7 @@ xuehuachezhan = {	# 雪桦车站
 			always = yes
 		}
 		else = {
-			culture_group = finno_ugric
-			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
-			}
+			always = yes
 		}
 	}
 	on_built = {
@@ -3313,11 +3525,7 @@ xuehuachezhan = {	# 雪桦车站
 			always = yes
 		}
 		else = {
-			culture_group = finno_ugric
-			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
-			}
+			always = yes
 		}
 	}
 	can_upgrade_trigger = {
@@ -3328,11 +3536,7 @@ xuehuachezhan = {	# 雪桦车站
 			always = yes
 		}
 		else = {
-			culture_group = finno_ugric
-			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
-			}
+			always = yes
 		}
 	}
 	keep_trigger = { }
@@ -3456,11 +3660,7 @@ dashuniu = {	# 大枢纽
 			always = yes
 		}
 		else = {
-			culture_group = east_slavic
-			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
-			}
+			always = yes
 		}
 	}
 	on_built = {
@@ -3477,11 +3677,7 @@ dashuniu = {	# 大枢纽
 			always = yes
 		}
 		else = {
-			culture_group = east_slavic
-			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
-			}
+			always = yes
 		}
 	}
 	can_upgrade_trigger = {
@@ -3492,11 +3688,7 @@ dashuniu = {	# 大枢纽
 			always = yes
 		}
 		else = {
-			culture_group = east_slavic
-			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
-			}
+			always = yes
 		}
 	}
 	keep_trigger = { }
@@ -3626,7 +3818,7 @@ xinjijiecheng = {	# 新基捷城
 			always = yes
 		}
 		else = {
-			culture_group = east_slavic
+			culture = ruthenian
 			OR = {
 				has_owner_culture = yes
 				has_owner_accepted_culture = yes
@@ -3647,7 +3839,7 @@ xinjijiecheng = {	# 新基捷城
 			always = yes
 		}
 		else = {
-			culture_group = east_slavic
+			culture = ruthenian
 			OR = {
 				has_owner_culture = yes
 				has_owner_accepted_culture = yes
@@ -3662,7 +3854,7 @@ xinjijiecheng = {	# 新基捷城
 			always = yes
 		}
 		else = {
-			culture_group = east_slavic
+			culture = ruthenian
 			OR = {
 				has_owner_culture = yes
 				has_owner_accepted_culture = yes
@@ -3796,7 +3988,7 @@ jingshurongdong = {	# 晶树溶洞
 			always = yes
 		}
 		else = {
-			culture_group = east_slavic
+			culture = ruthenian
 			OR = {
 				has_owner_culture = yes
 				has_owner_accepted_culture = yes
@@ -3817,7 +4009,7 @@ jingshurongdong = {	# 晶树溶洞
 			always = yes
 		}
 		else = {
-			culture_group = east_slavic
+			culture = ruthenian
 			OR = {
 				has_owner_culture = yes
 				has_owner_accepted_culture = yes
@@ -3832,7 +4024,7 @@ jingshurongdong = {	# 晶树溶洞
 			always = yes
 		}
 		else = {
-			culture_group = east_slavic
+			culture = ruthenian
 			OR = {
 				has_owner_culture = yes
 				has_owner_accepted_culture = yes
@@ -3950,7 +4142,7 @@ tepuluolvzhou = {	# 特普洛绿洲
 	build_cost = 0
 	can_be_moved = no
 	move_days_per_unit_distance = 10
-	starting_tier = 2
+	starting_tier = 1
 	type = monument
 	build_trigger = {
 		if = {
@@ -3960,7 +4152,7 @@ tepuluolvzhou = {	# 特普洛绿洲
 			always = yes
 		}
 		else = {
-			culture_group = tartar
+			culture = ruthenian
 			OR = {
 				has_owner_culture = yes
 				has_owner_accepted_culture = yes
@@ -3981,7 +4173,7 @@ tepuluolvzhou = {	# 特普洛绿洲
 			always = yes
 		}
 		else = {
-			culture_group = tartar
+			culture = ruthenian
 			OR = {
 				has_owner_culture = yes
 				has_owner_accepted_culture = yes
@@ -3996,7 +4188,7 @@ tepuluolvzhou = {	# 特普洛绿洲
 			always = yes
 		}
 		else = {
-			culture_group = tartar
+			culture = ruthenian
 			OR = {
 				has_owner_culture = yes
 				has_owner_accepted_culture = yes
@@ -4120,7 +4312,7 @@ xingguanchangxia = {	# 星贯长峡
 	build_cost = 0
 	can_be_moved = no
 	move_days_per_unit_distance = 10
-	starting_tier = 1
+	starting_tier = 0
 	type = monument
 	build_trigger = {
 		if = {
@@ -4130,11 +4322,7 @@ xingguanchangxia = {	# 星贯长峡
 			always = yes
 		}
 		else = {
-			culture_group = finno_ugric
-			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
-			}
+			always = yes
 		}
 	}
 	on_built = {
@@ -4151,11 +4339,7 @@ xingguanchangxia = {	# 星贯长峡
 			always = yes
 		}
 		else = {
-			culture_group = finno_ugric
-			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
-			}
+			always = yes
 		}
 	}
 	can_upgrade_trigger = {
@@ -4166,11 +4350,7 @@ xingguanchangxia = {	# 星贯长峡
 			always = yes
 		}
 		else = {
-			culture_group = finno_ugric
-			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
-			}
+			always = yes
 		}
 	}
 	keep_trigger = { }
@@ -4287,7 +4467,7 @@ jiujijiecheng = {	# 旧基捷城
 	build_cost = 0
 	can_be_moved = no
 	move_days_per_unit_distance = 10
-	starting_tier = 2
+	starting_tier = 3
 	type = monument
 	build_trigger = {
 		if = {
@@ -4297,10 +4477,17 @@ jiujijiecheng = {	# 旧基捷城
 			always = yes
 		}
 		else = {
-			culture_group = tartar
 			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
+				AND = {
+					culture_group = tartar
+					OR = {
+						has_owner_culture = yes
+						has_owner_accepted_culture = yes
+					}
+				}
+				owner = {
+					is_nomad = yes
+				}
 			}
 		}
 	}
@@ -4318,10 +4505,17 @@ jiujijiecheng = {	# 旧基捷城
 			always = yes
 		}
 		else = {
-			culture_group = tartar
 			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
+				AND = {
+					culture_group = tartar
+					OR = {
+						has_owner_culture = yes
+						has_owner_accepted_culture = yes
+					}
+				}
+				owner = {
+					is_nomad = yes
+				}
 			}
 		}
 	}
@@ -4333,10 +4527,17 @@ jiujijiecheng = {	# 旧基捷城
 			always = yes
 		}
 		else = {
-			culture_group = tartar
 			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
+				AND = {
+					culture_group = tartar
+					OR = {
+						has_owner_culture = yes
+						has_owner_accepted_culture = yes
+					}
+				}
+				owner = {
+					is_nomad = yes
+				}
 			}
 		}
 	}
@@ -4458,7 +4659,7 @@ bingyingzhijinggong = {	# 冰映之镜宫
 	build_cost = 0
 	can_be_moved = no
 	move_days_per_unit_distance = 10
-	starting_tier = 3
+	starting_tier = 0
 	type = monument
 	build_trigger = {
 		if = {
@@ -4468,10 +4669,17 @@ bingyingzhijinggong = {	# 冰映之镜宫
 			always = yes
 		}
 		else = {
-			culture_group = tartar
 			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
+				AND = {
+					culture_group = tartar
+					OR = {
+						has_owner_culture = yes
+						has_owner_accepted_culture = yes
+					}
+				}
+				owner = {
+					is_nomad = yes
+				}
 			}
 		}
 	}
@@ -4489,10 +4697,17 @@ bingyingzhijinggong = {	# 冰映之镜宫
 			always = yes
 		}
 		else = {
-			culture_group = tartar
 			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
+				AND = {
+					culture_group = tartar
+					OR = {
+						has_owner_culture = yes
+						has_owner_accepted_culture = yes
+					}
+				}
+				owner = {
+					is_nomad = yes
+				}
 			}
 		}
 	}
@@ -4504,10 +4719,17 @@ bingyingzhijinggong = {	# 冰映之镜宫
 			always = yes
 		}
 		else = {
-			culture_group = tartar
 			OR = {
-				has_owner_culture = yes
-				has_owner_accepted_culture = yes
+				AND = {
+					culture_group = tartar
+					OR = {
+						has_owner_culture = yes
+						has_owner_accepted_culture = yes
+					}
+				}
+				owner = {
+					is_nomad = yes
+				}
 			}
 		}
 	}
@@ -4625,7 +4847,7 @@ ruyizhifeng = {	# 如翼之峰
 	build_cost = 0
 	can_be_moved = no
 	move_days_per_unit_distance = 10
-	starting_tier = 3
+	starting_tier = 0
 	type = monument
 	build_trigger = {
 		if = {
@@ -4635,7 +4857,7 @@ ruyizhifeng = {	# 如翼之峰
 			always = yes
 		}
 		else = {
-			culture_group = finno_ugric
+			culture = uralic
 			OR = {
 				has_owner_culture = yes
 				has_owner_accepted_culture = yes
@@ -4656,7 +4878,7 @@ ruyizhifeng = {	# 如翼之峰
 			always = yes
 		}
 		else = {
-			culture_group = finno_ugric
+			culture = uralic
 			OR = {
 				has_owner_culture = yes
 				has_owner_accepted_culture = yes
@@ -4671,7 +4893,7 @@ ruyizhifeng = {	# 如翼之峰
 			always = yes
 		}
 		else = {
-			culture_group = finno_ugric
+			culture = uralic
 			OR = {
 				has_owner_culture = yes
 				has_owner_accepted_culture = yes
@@ -4792,7 +5014,7 @@ beiluowodigang = {	# 贝洛沃迪港
 	build_cost = 0
 	can_be_moved = no
 	move_days_per_unit_distance = 10
-	starting_tier = 3
+	starting_tier = 2
 	type = monument
 	build_trigger = {
 		if = {
@@ -4802,11 +5024,11 @@ beiluowodigang = {	# 贝洛沃迪港
 			always = yes
 		}
 		else = {
-			culture_group = evenks
 			OR = {
 				has_owner_culture = yes
 				has_owner_accepted_culture = yes
 			}
+			province_has_center_of_trade_of_level = 1
 		}
 	}
 	on_built = {
@@ -4823,11 +5045,11 @@ beiluowodigang = {	# 贝洛沃迪港
 			always = yes
 		}
 		else = {
-			culture_group = evenks
 			OR = {
 				has_owner_culture = yes
 				has_owner_accepted_culture = yes
 			}
+			province_has_center_of_trade_of_level = 1
 		}
 	}
 	can_upgrade_trigger = {
@@ -4838,11 +5060,11 @@ beiluowodigang = {	# 贝洛沃迪港
 			always = yes
 		}
 		else = {
-			culture_group = evenks
 			OR = {
 				has_owner_culture = yes
 				has_owner_accepted_culture = yes
 			}
+			province_has_center_of_trade_of_level = 1
 		}
 	}
 	keep_trigger = { }
@@ -4941,6 +5163,8 @@ beiluowodigang = {	# 贝洛沃迪港
 				sea_repair = yes
 			}
 		}
-		on_upgraded = { }
+		on_upgraded = {
+			center_of_trade = 3
+		}
 	}
 }

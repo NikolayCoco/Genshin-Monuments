@@ -3030,6 +3030,264 @@ country_decisions = {
 						}
 						NOT = { owner = { has_country_modifier = gs_leader_dulin } }
 					}
+					########________至冬________################________至冬________################________至冬________########
+					########________至冬________################________至冬________################________至冬________########
+					########________至冬________################________至冬________################________至冬________########
+					########________至冬________################________至冬________################________至冬________########
+					########________至冬________################________至冬________################________至冬________########
+					AND = {
+						has_great_project = {
+							type = xunliezhemuwu
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							AND = {
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+								province_has_center_of_trade_of_level = 1
+							}
+						}
+						NOT = { province_has_center_of_trade_of_level = 3 }
+					}
+					AND = {
+						has_great_project = {
+							type = xunliezhemuwu
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							AND = {
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+								province_has_center_of_trade_of_level = 1
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_aluoxia } }
+					}
+					AND = {
+						has_great_project = {
+							type = haixiezhen
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							AND = {
+								culture_group = east_slavic
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+							}
+						}
+						NOT = {
+							AND = {
+								trade_goods = fish
+								has_global_flag = gs_haixiezhen_changed_price
+							}
+						}
+					}
+					AND = {
+						has_great_project = {
+							type = haixiezhen
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							AND = {
+								culture_group = east_slavic
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_gongzi } }
+					}
+					AND = {
+						has_great_project = {
+							type = zhidonggong
+							tier = 2
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							AND = {
+								OR = {
+									AND = {
+										culture_group = east_slavic
+										OR = {
+											has_owner_culture = yes
+											has_owner_accepted_culture = yes
+										}
+									}
+									AND = {
+										religion = orthodox
+										has_owner_religion = yes
+									}
+								}
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_danika } }
+					}
+					AND = {
+						has_great_project = {
+							type = zhidonggong
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							AND = {
+								OR = {
+									AND = {
+										culture_group = east_slavic
+										OR = {
+											has_owner_culture = yes
+											has_owner_accepted_culture = yes
+										}
+									}
+									AND = {
+										religion = orthodox
+										has_owner_religion = yes
+									}
+								}
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_anastasya } }
+					}
+					AND = {
+						has_great_project = {
+							type = gelubofu
+							tier = 2
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							AND = {
+								OR = {
+									AND = {
+										culture_group = east_slavic
+										OR = {
+											has_owner_culture = yes
+											has_owner_accepted_culture = yes
+										}
+									}
+									AND = {
+										religion = orthodox
+										has_owner_religion = yes
+									}
+								}
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_walieli } }
+					}
+					AND = {
+						has_great_project = {
+							type = dongqijunzongbu
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							AND = {
+								OR = {
+									AND = {
+										culture_group = east_slavic
+										OR = {
+											has_owner_culture = yes
+											has_owner_accepted_culture = yes
+										}
+									}
+									AND = {
+										religion = orthodox
+										has_owner_religion = yes
+									}
+								}
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_weisina } }
+					}
+					AND = {
+						has_great_project = {
+							type = keshinikezhiju
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							AND = {
+								always = yes
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_mitiya } }
+					}
+					AND = {
+						has_great_project = {
+							type = beidaodeshengsuo
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							AND = {
+								religion = orthodox
+								has_owner_religion = yes
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_aodaita } }
+					}
+					AND = {
+						has_great_project = {
+							type = caibingzhen
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							AND = {
+								culture_group = east_slavic
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+							}
+						}
+						NOT = {
+							trade_goods = gems
+						}
+					}
+					AND = {
+						has_great_project = {
+							type = xigedongku
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							AND = {
+								culture = uralic
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_woyanisha } }
+					}
+					AND = {
+						has_great_project = {
+							type = beiluowodigang
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							AND = {
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+								province_has_center_of_trade_of_level = 1
+							}
+						}
+						NOT = { province_has_center_of_trade_of_level = 3 }
+					}
 				}
 			}
 		}
@@ -7054,6 +7312,7 @@ country_decisions = {
 							name = gs_leader_sangduonie
 							duration = -1
 						}
+						custom_tooltip = desc_gs_leader_sangduonie
 					}
 				}
 				if = {
@@ -7341,6 +7600,382 @@ country_decisions = {
 						}
 						custom_tooltip = desc_gs_leader_dulin
 					}
+				}
+				########________至冬________################________至冬________################________至冬________########
+				########________至冬________################________至冬________################________至冬________########
+				########________至冬________################________至冬________################________至冬________########
+				########________至冬________################________至冬________################________至冬________########
+				########________至冬________################________至冬________################________至冬________########
+				if = {
+					limit = {
+						has_great_project = {
+							type = xunliezhemuwu
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							AND = {
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+								province_has_center_of_trade_of_level = 1
+							}
+						}
+						NOT = { province_has_center_of_trade_of_level = 3 }
+					}
+					center_of_trade = 3
+					add_center_of_trade_level = 3
+					create_or_add_center_of_trade_level = 3
+				}
+				if = {
+					limit = {
+						has_great_project = {
+							type = xunliezhemuwu
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							AND = {
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+								province_has_center_of_trade_of_level = 1
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_aluoxia } }
+					}
+					owner = {
+						add_country_modifier = {
+							name = gs_leader_aluoxia
+							duration = -1
+						}
+						custom_tooltip = desc_gs_leader_aluoxia
+					}
+				}
+				if = {
+					limit = {
+						has_great_project = {
+							type = haixiezhen
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							AND = {
+								culture_group = east_slavic
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+							}
+						}
+						NOT = {
+							AND = {
+								trade_goods = fish
+								has_global_flag = gs_haixiezhen_changed_price
+							}
+						}
+					}
+					if = {
+						limit = {
+							NOT = {
+								trade_goods = fish
+							}
+						}
+						change_trade_goods = fish
+					}
+					if = {
+						limit = {
+							NOT = {
+								has_global_flag = gs_haixiezhen_changed_price
+							}
+						}
+						change_price = {
+							trade_goods = fish
+							key = haixiezhen
+							value = 1
+							duration = -1
+						}
+						set_global_flag = gs_haixiezhen_changed_price
+					}
+				}
+				if = {
+					limit = {
+						has_great_project = {
+							type = haixiezhen
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							AND = {
+								culture_group = east_slavic
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_gongzi } }
+					}
+					owner = {
+						add_country_modifier = {
+							name = gs_leader_gongzi
+							duration = -1
+						}
+						custom_tooltip = desc_gs_leader_gongzi
+					}
+				}
+				if = {
+					limit = {
+						has_great_project = {
+							type = zhidonggong
+							tier = 2
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							AND = {
+								OR = {
+									AND = {
+										culture_group = east_slavic
+										OR = {
+											has_owner_culture = yes
+											has_owner_accepted_culture = yes
+										}
+									}
+									AND = {
+										religion = orthodox
+										has_owner_religion = yes
+									}
+								}
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_danika } }
+					}
+					owner = {
+						add_country_modifier = {
+							name = gs_leader_danika
+							duration = -1
+						}
+						custom_tooltip = desc_gs_leader_danika
+					}
+				}
+				if = {
+					limit = {
+						has_great_project = {
+							type = zhidonggong
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							AND = {
+								OR = {
+									AND = {
+										culture_group = east_slavic
+										OR = {
+											has_owner_culture = yes
+											has_owner_accepted_culture = yes
+										}
+									}
+									AND = {
+										religion = orthodox
+										has_owner_religion = yes
+									}
+								}
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_anastasya } }
+					}
+					owner = {
+						add_country_modifier = {
+							name = gs_leader_anastasya
+							duration = -1
+						}
+						custom_tooltip = desc_gs_leader_anastasya
+					}
+				}
+				if = {
+					limit = {
+						has_great_project = {
+							type = gelubofu
+							tier = 2
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							AND = {
+								OR = {
+									AND = {
+										culture_group = east_slavic
+										OR = {
+											has_owner_culture = yes
+											has_owner_accepted_culture = yes
+										}
+									}
+									AND = {
+										religion = orthodox
+										has_owner_religion = yes
+									}
+								}
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_walieli } }
+					}
+					owner = {
+						add_country_modifier = {
+							name = gs_leader_walieli
+							duration = -1
+						}
+						custom_tooltip = desc_gs_leader_walieli
+					}
+				}
+				if = {
+					limit = {
+						has_great_project = {
+							type = dongqijunzongbu
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							AND = {
+								OR = {
+									AND = {
+										culture_group = east_slavic
+										OR = {
+											has_owner_culture = yes
+											has_owner_accepted_culture = yes
+										}
+									}
+									AND = {
+										religion = orthodox
+										has_owner_religion = yes
+									}
+								}
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_weisina } }
+					}
+					owner = {
+						add_country_modifier = {
+							name = gs_leader_weisina
+							duration = -1
+						}
+						custom_tooltip = desc_gs_leader_weisina
+					}
+				}
+				if = {
+					limit = {
+						has_great_project = {
+							type = keshinikezhiju
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							AND = {
+								always = yes
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_mitiya } }
+					}
+					owner = {
+						add_country_modifier = {
+							name = gs_leader_mitiya
+							duration = -1
+						}
+						custom_tooltip = desc_gs_leader_mitiya
+					}
+				}
+				if = {
+					limit = {
+						has_great_project = {
+							type = beidaodeshengsuo
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							AND = {
+								religion = orthodox
+								has_owner_religion = yes
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_aodaita } }
+					}
+					owner = {
+						add_country_modifier = {
+							name = gs_leader_aodaita
+							duration = -1
+						}
+						custom_tooltip = desc_gs_leader_aodaita
+					}
+				}
+				if = {
+					limit = {
+						has_great_project = {
+							type = caibingzhen
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							AND = {
+								culture_group = east_slavic
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+							}
+						}
+						NOT = {
+							trade_goods = gems
+						}
+					}
+					change_trade_goods = gems
+				}
+				if = {
+					limit = {
+						has_great_project = {
+							type = xigedongku
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							AND = {
+								culture = uralic
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+							}
+						}
+						NOT = { owner = { has_country_modifier = gs_leader_woyanisha } }
+					}
+					owner = {
+						add_country_modifier = {
+							name = gs_leader_woyanisha
+							duration = -1
+						}
+						custom_tooltip = desc_gs_leader_woyanisha
+					}
+				}
+				if = {
+					limit = {
+						has_great_project = {
+							type = beiluowodigang
+							tier = 3
+						}
+						OR = {
+							gs_monuments_unlimit_trigger = yes
+							AND = {
+								OR = {
+									has_owner_culture = yes
+									has_owner_accepted_culture = yes
+								}
+								province_has_center_of_trade_of_level = 1
+							}
+						}
+						NOT = { province_has_center_of_trade_of_level = 3 }
+					}
+					center_of_trade = 3
+					add_center_of_trade_level = 3
+					create_or_add_center_of_trade_level = 3
 				}
 			}
 			custom_tooltip = gs_refresh_reward_end_tt
