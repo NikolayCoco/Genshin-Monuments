@@ -4178,7 +4178,7 @@ linshikongku = {	# 鳞石空窟
 			always = yes
 		}
 		else = {
-			culture = ruthenian
+			culture_group = east_slavic
 			OR = {
 				has_owner_culture = yes
 				has_owner_accepted_culture = yes
@@ -4199,7 +4199,7 @@ linshikongku = {	# 鳞石空窟
 			always = yes
 		}
 		else = {
-			culture = ruthenian
+			culture_group = east_slavic
 			OR = {
 				has_owner_culture = yes
 				has_owner_accepted_culture = yes
@@ -4214,7 +4214,7 @@ linshikongku = {	# 鳞石空窟
 			always = yes
 		}
 		else = {
-			culture = ruthenian
+			culture_group = east_slavic
 			OR = {
 				has_owner_culture = yes
 				has_owner_accepted_culture = yes
@@ -4348,7 +4348,7 @@ tepuluolvzhou = {	# 特普洛绿洲
 			always = yes
 		}
 		else = {
-			culture = ruthenian
+			culture_group = east_slavic
 			OR = {
 				has_owner_culture = yes
 				has_owner_accepted_culture = yes
@@ -4369,7 +4369,7 @@ tepuluolvzhou = {	# 特普洛绿洲
 			always = yes
 		}
 		else = {
-			culture = ruthenian
+			culture_group = east_slavic
 			OR = {
 				has_owner_culture = yes
 				has_owner_accepted_culture = yes
@@ -4384,7 +4384,7 @@ tepuluolvzhou = {	# 特普洛绿洲
 			always = yes
 		}
 		else = {
-			culture = ruthenian
+			culture_group = east_slavic
 			OR = {
 				has_owner_culture = yes
 				has_owner_accepted_culture = yes
@@ -4655,7 +4655,7 @@ xingguanchangxia = {	# 星贯长峡
 }
 
 jiujijiecheng = {	# 旧基捷城
-	start = 464 # 阿斯特拉罕
+	start = 303 # 萨拉托夫
 	date = -1426.01.01
 	time = {
 		months = 0
